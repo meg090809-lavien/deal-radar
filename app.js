@@ -69,7 +69,7 @@ function render(){
     const color=/^#[0-9a-f]{3,8}$/i.test(s.color)?s.color:"#d93a26";
     return `<article class="deal"><div class="top"><span class="brand" style="background:${color}">${esc(s.name)}</span>${tags.join("")}</div>
       <h3>${esc(d.title)}</h3>${d.detail?`<p>${esc(d.detail)}</p>`:""}
-      <div class="meta"><span>${period}</span><span>${esc(reg)}</span>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">來源 ↗</a>`:""}</div></article>`;
+      <div class="meta"><span>${period}</span><span>${esc(reg)}</span>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">看新聞 ↗</a>`:""}</div></article>`;
   }).join("");
 }
 
