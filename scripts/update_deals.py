@@ -69,6 +69,9 @@ def parse_items(xml_bytes: bytes) -> list[dict]:
         # Google News titles end with " - 媒體名稱"
         if source and title.endswith(" - " + source):
             title = title[: -len(source) - 3].strip()
+        # drop section labels some sites append, e.g. "標題 | 生活消費 | 生活"
+        while (m := re.search(r"\s*[|｜]\s*[^|｜]{1,12}$", title)) and m.start() > 10:
+            title = title[: m.start()].strip()
         items.append({"title": title, "url": link, "source": source, "when": when})
     return items
 
@@ -102,7 +105,7 @@ def deals_for(store: dict, cutoff: datetime) -> list[dict]:
             continue
         if not DEAL_WORDS.search(t) or NOT_DEALS.search(t):
             continue
-        key = re.sub(r"\W", "", t)[:30]
+        key = re.sub(r"\W", "", t)[:20]
         if key in seen:
             continue
         seen.add(key)
