@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>連鎖店優惠雷達</title>
+<meta name="description" content="一個追蹤台灣連鎖店優惠的小工具，涵蓋速食、超市量販、便利商店、咖啡、手搖飲料、餐廳與藥妝。每天自動用網路搜尋整理目前進行中的優惠，可依縣市、店家類型與店家下拉選單篩選，並附上資料來源連結。類似優惠懶人包、DM 整理或省錢情報看板。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ee,#1a1210);--card:light-dark(#ffffff,#2a1d19);--ink:light-dark(#2b1a14,#fbeee6);--mute:light-dark(#7a6158,#c4aa9f);--red:#d93a26;--yel:#ffc23d;--line:light-dark(#f0dccb,#4a332b);--soft:light-dark(#fff1dc,#3a2820)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:var(--red);color:#fff;padding:22px 16px 18px}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:0;font-weight:900;letter-spacing:.02em}
+h1 span{background:var(--yel);color:#2b1a14;padding:0 .2em;border-radius:6px;margin-left:.15em}
+.sub{margin:8px 0 0;opacity:.92;font-size:15px}
+.bar{background:var(--yel);color:#2b1a14;padding:14px 16px;position:sticky;top:0;z-index:5;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:10px;align-items:end}
+label{display:block;font-size:13px;font-weight:700}
+select,input{width:100%;font:inherit;font-size:16px;height:44px;padding:0 10px;border:2px solid #2b1a14;border-radius:10px;background:#fff;color:#2b1a14;margin-top:3px}
+select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #2b1a14;outline-offset:2px}
+button{font:inherit;font-weight:700;height:44px;padding:0 16px;border-radius:10px;border:2px solid #2b1a14;background:#2b1a14;color:#fff;cursor:pointer;white-space:nowrap}
+button:disabled{opacity:.55;cursor:wait}
+.go{display:flex;gap:8px}.go button{flex:1}button.alt{background:#fff;color:#2b1a14}
+button.ghost{background:transparent;color:inherit;border-color:currentColor;height:36px;padding:0 12px;font-size:14px}
+@media(max-width:760px){.bar{position:static}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters .go{grid-column:1/-1}}
+main{padding:18px 16px 40px}
+.status{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;color:var(--mute);font-size:14px;margin-bottom:14px}
+.status b{color:var(--ink)}
+.prog{flex-basis:100%;display:none;background:var(--soft);border-radius:10px;padding:10px 12px;color:var(--ink)}
+.prog.on{display:block}
+.prog i{display:block;height:6px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden}
+.prog i s{display:block;height:100%;background:var(--red);width:0;transition:width .4s}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.deal{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:900;font-size:14px;padding:2px 10px;border-radius:999px;color:#fff}
+.tag{font-size:13px;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--ink)}
+.tag.hot{background:var(--red);color:#fff}
+.deal h3{margin:0;font-size:18px;line-height:1.35}
+.deal p{margin:0;font-size:15px;color:var(--ink)}
+.meta{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:auto}
+.meta a{color:var(--red);font-weight:700;text-decoration:none}
+.meta a:hover{text-decoration:underline}
+.empty{background:var(--card);border:2px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mute)}
+.empty b{color:var(--ink);display:block;font-size:18px;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{font-size:14px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);height:auto;font-weight:500}
+.chip.on{border-color:var(--red);background:var(--red);color:#fff}
+.chip small{opacity:.75;margin-left:4px}
+footer{color:var(--mute);font-size:13px;padding:0 16px 30px}
+.err{color:var(--red);font-weight:700}
+@media(prefers-reduced-motion:reduce){.prog i s{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>連鎖店優惠<span>雷達</span></h1>
+  <p class="sub">打開就看到麥當勞、全聯、大買家、摩斯、肯德基等連鎖店正在進行的優惠，資料每天自動上網整理。</p>
+</div></header>
+
+<div class="bar"><div class="wrap filters">
+  <div><label for="city">縣市</label><select id="city"></select></div>
+  <div><label for="type">店家類型</label><select id="type"></select></div>
+  <div><label for="store">店家</label><select id="store"></select></div>
+  <div><label for="q">關鍵字</label><input id="q" type="search" placeholder="例：買一送一、咖啡"></div>
+  <div class="go"><button id="clear" type="button" class="alt">清除選擇</button></div>
+</div></div>
+
+<main><div class="wrap">
+  <div class="status" id="status"><span id="count">載入中…</span><span id="updated"></span>
+    <div class="prog" id="prog"><span id="progText"></span><i><s id="progBar"></s></i></div>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="list"></div>
+</div></main>
+
+<footer><div class="wrap">優惠內容每天由 Claude 搜尋網路新聞與官方公告自動整理，可能有遺漏或變動，使用前請以店家官網、APP 或門市公告為準。多數連鎖優惠全台適用；選了縣市時，會一併顯示該縣市限定的活動。</div></footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

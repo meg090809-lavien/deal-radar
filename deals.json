@@ -1,0 +1,7 @@
+{
+ "updatedAt": "2026-12-21T10:40:00+08:00",
+ "stores": {
+  "mcd": {"updatedAt": "2026-12-21T10:40:00+08:00", "deals": [{"title": "寵物趣咬玩具系列開賣", "detail": "嚼嚼薯、炫風球、拖鞋派、飛天餅 4 款；套餐加購價 199 元，單買 219 元，每人每筆限購 4 個，售完為止。", "start": "2026-12-16", "end": "", "regions": ["全台"], "channel": "門市／得來速／APP／歡樂送", "url": "https://www.businesstoday.com.tw/article/category/183030/post/202612140006/"}]},
+  "kfc": {"updatedAt": "2026-12-21T10:40:00+08:00", "deals": [{"title": "分享桶任選 399 元", "detail": "經典分享桶（咔啦脆雞 x6＋原味蛋撻 x6）、無骨分享桶等 3 款分享桶任選只要 399 元。", "start": "2026-12-15", "end": "2027-01-04", "regions": ["全台"], "channel": "門市／APP", "url": "https://www.setn.com/news/1956430"}]}
+ }
+}

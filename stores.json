@@ -1,0 +1,314 @@
+[
+ {
+  "id": "fast",
+  "name": "速食",
+  "stores": [
+   {
+    "id": "mcd",
+    "name": "麥當勞",
+    "color": "#da291c"
+   },
+   {
+    "id": "kfc",
+    "name": "肯德基",
+    "color": "#a3080c"
+   },
+   {
+    "id": "mos",
+    "name": "摩斯漢堡",
+    "color": "#007a3d"
+   },
+   {
+    "id": "bk",
+    "name": "漢堡王",
+    "color": "#d35400"
+   },
+   {
+    "id": "tkk",
+    "name": "頂呱呱",
+    "color": "#c0392b"
+   },
+   {
+    "id": "pizzahut",
+    "name": "必勝客",
+    "color": "#b3001b"
+   },
+   {
+    "id": "dominos",
+    "name": "達美樂",
+    "color": "#006491"
+   }
+  ]
+ },
+ {
+  "id": "market",
+  "name": "超市・量販",
+  "stores": [
+   {
+    "id": "pxmart",
+    "name": "全聯",
+    "color": "#0058a3"
+   },
+   {
+    "id": "savesafe",
+    "name": "大買家",
+    "color": "#e4002b"
+   },
+   {
+    "id": "carrefour",
+    "name": "家樂福",
+    "color": "#004e9e"
+   },
+   {
+    "id": "costco",
+    "name": "好市多",
+    "color": "#005daa"
+   },
+   {
+    "id": "simple",
+    "name": "美廉社",
+    "color": "#e95513"
+   },
+   {
+    "id": "rtmart",
+    "name": "大潤發",
+    "color": "#d0021b"
+   }
+  ]
+ },
+ {
+  "id": "cvs",
+  "name": "便利商店",
+  "stores": [
+   {
+    "id": "seven",
+    "name": "7-ELEVEN",
+    "color": "#008163"
+   },
+   {
+    "id": "family",
+    "name": "全家",
+    "color": "#00a0e9"
+   },
+   {
+    "id": "hilife",
+    "name": "萊爾富",
+    "color": "#d7000f"
+   },
+   {
+    "id": "okmart",
+    "name": "OK超商",
+    "color": "#e60012"
+   }
+  ]
+ },
+ {
+  "id": "coffee",
+  "name": "咖啡",
+  "stores": [
+   {
+    "id": "starbucks",
+    "name": "星巴克",
+    "color": "#00704a"
+   },
+   {
+    "id": "louisa",
+    "name": "路易莎",
+    "color": "#5a3e2b"
+   },
+   {
+    "id": "85c",
+    "name": "85度C",
+    "color": "#8b1a2b"
+   },
+   {
+    "id": "cama",
+    "name": "cama café",
+    "color": "#3d2b1f"
+   }
+  ]
+ },
+ {
+  "id": "drink",
+  "name": "手搖飲料",
+  "stores": [
+   {
+    "id": "50lan",
+    "name": "50嵐",
+    "color": "#1f5fa8"
+   },
+   {
+    "id": "chingshin",
+    "name": "清心福全",
+    "color": "#e86a10"
+   },
+   {
+    "id": "coco",
+    "name": "CoCo都可",
+    "color": "#d81e5b"
+   },
+   {
+    "id": "milkshop",
+    "name": "迷客夏",
+    "color": "#2e7d32"
+   },
+   {
+    "id": "kebuke",
+    "name": "可不可熟成紅茶",
+    "color": "#1d3c34"
+   },
+   {
+    "id": "wootea",
+    "name": "五桐號",
+    "color": "#c62828"
+   },
+   {
+    "id": "macu",
+    "name": "麻古茶坊",
+    "color": "#f39c12"
+   },
+   {
+    "id": "truedan",
+    "name": "珍煮丹",
+    "color": "#3e2723"
+   },
+   {
+    "id": "hechaloh",
+    "name": "鶴茶樓",
+    "color": "#0f4c5c"
+   },
+   {
+    "id": "tp_tea",
+    "name": "茶湯會",
+    "color": "#7c4a1e"
+   },
+   {
+    "id": "dayungs",
+    "name": "大苑子",
+    "color": "#e65100"
+   },
+   {
+    "id": "yimuday",
+    "name": "一沐日",
+    "color": "#00897b"
+   },
+   {
+    "id": "dejeng",
+    "name": "得正",
+    "color": "#263238"
+   },
+   {
+    "id": "chunshuitang",
+    "name": "春水堂",
+    "color": "#8d6e63"
+   },
+   {
+    "id": "guiji",
+    "name": "龜記",
+    "color": "#2e4057"
+   },
+   {
+    "id": "comebuy",
+    "name": "COMEBUY",
+    "color": "#e91e63"
+   },
+   {
+    "id": "chatime",
+    "name": "日出茶太",
+    "color": "#6a1b9a"
+   },
+   {
+    "id": "laolai",
+    "name": "老賴茶棧",
+    "color": "#a1887f"
+   },
+   {
+    "id": "wanpo",
+    "name": "萬波島嶼紅茶",
+    "color": "#1565c0"
+   },
+   {
+    "id": "unocha",
+    "name": "烏弄",
+    "color": "#5d4037"
+   },
+   {
+    "id": "xianhedao",
+    "name": "先喝道",
+    "color": "#b71c1c"
+   },
+   {
+    "id": "gongcha",
+    "name": "貢茶",
+    "color": "#8e0000"
+   },
+   {
+    "id": "chicha",
+    "name": "吃茶三千",
+    "color": "#455a64"
+   },
+   {
+    "id": "sharetea",
+    "name": "歇腳亭",
+    "color": "#00695c"
+   }
+  ]
+ },
+ {
+  "id": "rest",
+  "name": "餐廳",
+  "stores": [
+   {
+    "id": "wowprime",
+    "name": "王品集團",
+    "color": "#7b1e3c"
+   },
+   {
+    "id": "thaitown",
+    "name": "瓦城",
+    "color": "#b07d1a"
+   },
+   {
+    "id": "sushiexpress",
+    "name": "爭鮮",
+    "color": "#d32f2f"
+   },
+   {
+    "id": "kura",
+    "name": "藏壽司",
+    "color": "#1b3a6b"
+   },
+   {
+    "id": "sushiro",
+    "name": "壽司郎",
+    "color": "#c8102e"
+   },
+   {
+    "id": "eatogether",
+    "name": "饗賓集團",
+    "color": "#6d4c41"
+   }
+  ]
+ },
+ {
+  "id": "drug",
+  "name": "藥妝・日用",
+  "stores": [
+   {
+    "id": "watsons",
+    "name": "屈臣氏",
+    "color": "#00a0af"
+   },
+   {
+    "id": "cosmed",
+    "name": "康是美",
+    "color": "#e4007f"
+   },
+   {
+    "id": "poya",
+    "name": "寶雅",
+    "color": "#e6007e"
+   }
+  ]
+ }
+]

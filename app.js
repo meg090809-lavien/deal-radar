@@ -1,0 +1,99 @@
+{
+const CITIES=["基隆市","臺北市","新北市","桃園市","新竹市","新竹縣","苗栗縣","臺中市","彰化縣","南投縣","雲林縣","嘉義市","嘉義縣","臺南市","高雄市","屏東縣","宜蘭縣","花蓮縣","臺東縣","澎湖縣","金門縣","連江縣"];
+const LS="dealradar.v1";
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
+const dayNum=s=>{const m=/^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s||"");return m?new Date(+m[1],m[2]-1,+m[3]).getTime():null};
+const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/60000);return m<1?"剛剛":m<60?m+" 分鐘前":m<1440?Math.round(m/60)+" 小時前":Math.round(m/1440)+" 天前"};
+const normCity=c=>String(c||"").replace(/台/g,"臺");
+
+let TYPES=[],STORES={},data={},updatedAt=null,loadError=false;
+
+function fillStores(){
+  const t=$("type").value,cur=$("store").value;
+  const list=Object.values(STORES).filter(s=>!t||s.type===t);
+  $("store").innerHTML='<option value="">全部店家</option>'+list.map(s=>`<option value="${esc(s.id)}">${esc(s.name)}</option>`).join("");
+  if(list.some(s=>s.id===cur))$("store").value=cur;
+}
+const saveF=()=>{try{localStorage.setItem(LS+".f",JSON.stringify({city:$("city").value,type:$("type").value,store:$("store").value}))}catch(e){}};
+function visibleStores(){
+  const t=$("type").value,s=$("store").value;
+  return Object.values(STORES).filter(x=>(!s||x.id===s)&&(!t||x.type===t));
+}
+function allDeals(){
+  const now=dayNum(today()),out=[];
+  for(const [id,d] of Object.entries(data)){
+    if(!STORES[id]||!Array.isArray(d?.deals))continue;
+    for(const x of d.deals){
+      const end=dayNum(x.end);
+      if(end!=null&&end<now)continue;
+      out.push({...x,store:id,_end:end,_start:dayNum(x.start)});
+    }
+  }
+  return out;
+}
+function render(){
+  const city=$("city").value,q=$("q").value.trim().toLowerCase();
+  const vis=new Set(visibleStores().map(s=>s.id));
+  const now=dayNum(today());
+  const base=allDeals().filter(d=>{
+    const r=(Array.isArray(d.regions)&&d.regions.length?d.regions:["全台"]).map(normCity);
+    if(city&&!r.some(x=>x==="全臺"||x.includes(city)||city.includes(x)))return false;
+    if(q&&!(d.title+" "+(d.detail||"")+" "+(d.channel||"")+" "+STORES[d.store].name).toLowerCase().includes(q))return false;
+    return true;
+  });
+  const t=$("type").value,sel=$("store").value;
+  $("chips").innerHTML=Object.values(STORES).filter(s=>!t||s.type===t).map(s=>{const n=base.filter(d=>d.store===s.id).length;return `<button type="button" class="chip${sel===s.id?" on":""}" data-s="${esc(s.id)}">${esc(s.name)}<small>${n}</small></button>`}).join("");
+  const rows=base.filter(d=>vis.has(d.store)).sort((a,b)=>(a._end??9e15)-(b._end??9e15));
+  $("count").innerHTML=`共 <b>${rows.length}</b> 則優惠`+(city?`・${esc(city)}`:"");
+  $("updated").textContent=updatedAt?`資料更新於 ${ago(updatedAt)}（每天自動更新）`:"";
+  if(!rows.length){
+    $("list").innerHTML=`<div class="empty" style="grid-column:1/-1"><b>${loadError?"資料載入失敗":updatedAt?"目前沒有符合條件的優惠":"還沒有優惠資料"}</b>${loadError?"請重新整理頁面再試一次。":updatedAt?"換個縣市、類型或關鍵字看看。":"第一次自動更新完成後就會出現。"}</div>`;
+    return;
+  }
+  $("list").innerHTML=rows.map(d=>{
+    const s=STORES[d.store];
+    const left=d._end!=null?Math.round((d._end-now)/864e5):null;
+    const notYet=d._start!=null&&d._start>now;
+    const tags=[];
+    if(notYet)tags.push(`<span class="tag">${esc(String(d.start).slice(5))} 開始</span>`);
+    else if(left!=null&&left<=3)tags.push(`<span class="tag hot">${left===0?"今天結束":"剩 "+left+" 天"}</span>`);
+    if(d.channel)tags.push(`<span class="tag">${esc(d.channel)}</span>`);
+    const reg=(Array.isArray(d.regions)&&d.regions.length?d.regions:["全台"]).join("、");
+    const url=/^https:\/\//.test(d.url||"")?d.url:"";
+    const period=(d.start||d.end)?`${esc(d.start||"即日起")} ～ ${esc(d.end||"售完為止")}`:"期間未公布";
+    const color=/^#[0-9a-f]{3,8}$/i.test(s.color)?s.color:"#d93a26";
+    return `<article class="deal"><div class="top"><span class="brand" style="background:${color}">${esc(s.name)}</span>${tags.join("")}</div>
+      <h3>${esc(d.title)}</h3>${d.detail?`<p>${esc(d.detail)}</p>`:""}
+      <div class="meta"><span>${period}</span><span>${esc(reg)}</span>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">來源 ↗</a>`:""}</div></article>`;
+  }).join("");
+}
+
+$("city").innerHTML='<option value="">全部縣市</option>'+CITIES.map(c=>`<option>${c}</option>`).join("");
+$("type").addEventListener("change",()=>{fillStores();saveF();render()});
+["city","store"].forEach(i=>$(i).addEventListener("change",()=>{saveF();render()}));
+$("q").addEventListener("input",render);
+$("chips").addEventListener("click",e=>{
+  const b=e.target.closest(".chip");if(!b)return;
+  $("store").value=$("store").value===b.dataset.s?"":b.dataset.s;saveF();render();
+});
+$("clear").addEventListener("click",()=>{$("city").value="";$("type").value="";fillStores();$("store").value="";$("q").value="";saveF();render()});
+
+(async()=>{
+  try{
+    const bust="?t="+Date.now();
+    const [types,deals]=await Promise.all([
+      fetch("stores.json"+bust).then(r=>{if(!r.ok)throw 0;return r.json()}),
+      fetch("deals.json"+bust).then(r=>r.ok?r.json():{}).catch(()=>({}))
+    ]);
+    TYPES=types;STORES={};
+    TYPES.forEach(t=>t.stores.forEach(s=>STORES[s.id]={...s,type:t.id}));
+    data=deals.stores||{};updatedAt=deals.updatedAt||null;
+  }catch(e){loadError=true}
+  $("type").innerHTML='<option value="">全部類型</option>'+TYPES.map(t=>`<option value="${esc(t.id)}">${esc(t.name)}</option>`).join("");
+  try{const f=JSON.parse(localStorage.getItem(LS+".f")||"{}");if(f.city)$("city").value=f.city;if(f.type)$("type").value=f.type;fillStores();if(f.store)$("store").value=f.store}catch(e){fillStores()}
+  render();
+})();
+}
