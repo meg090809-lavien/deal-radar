@@ -7,6 +7,8 @@ const pad=n=>String(n).padStart(2,"0");
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
 const dayNum=s=>{const m=/^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s||"");return m?new Date(+m[1],m[2]-1,+m[3]).getTime():null};
 const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/60000);return m<1?"剛剛":m<60?m+" 分鐘前":m<1440?Math.round(m/60)+" 小時前":Math.round(m/1440)+" 天前"};
+const grams=t=>{t=String(t).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,"");const g=new Set();for(let i=0;i<t.length-1;i++)g.add(t.slice(i,i+2));return g};
+const similar=(a,b)=>{let n=0;for(const x of a)if(b.has(x))n++;return n/Math.max(1,Math.min(a.size,b.size))>=0.45};
 const normCity=c=>String(c||"").replace(/台/g,"臺");
 
 let TYPES=[],STORES={},data={},updatedAt=null,loadError=false;
@@ -46,9 +48,18 @@ function render(){
     if(q&&!(d.title+" "+(d.detail||"")+" "+(d.channel||"")+" "+STORES[d.store].name).toLowerCase().includes(q))return false;
     return true;
   });
+  // same story reported by several outlets or listed under several stores: keep one card
+  base.sort((a,b)=>(a._end??9e15-(a._pub??0))-(b._end??9e15-(b._pub??0)));
+  const cards=[];
+  for(const d of base){
+    const g=grams(d.title);
+    const hit=cards.find(c=>c.url===d.url||similar(c.g,g));
+    if(hit){if(!hit.stores.includes(d.store))hit.stores.push(d.store)}
+    else cards.push({...d,g,stores:[d.store]});
+  }
   const t=$("type").value,sel=$("store").value;
-  $("chips").innerHTML=Object.values(STORES).filter(s=>!t||s.type===t).map(s=>{const n=base.filter(d=>d.store===s.id).length;return `<button type="button" class="chip${sel===s.id?" on":""}" data-s="${esc(s.id)}">${esc(s.name)}<small>${n}</small></button>`}).join("");
-  const rows=base.filter(d=>vis.has(d.store)).sort((a,b)=>(a._end??9e15-(a._pub??0))-(b._end??9e15-(b._pub??0)));
+  $("chips").innerHTML=Object.values(STORES).filter(s=>!t||s.type===t).map(s=>{const n=cards.filter(c=>c.stores.includes(s.id)).length;return `<button type="button" class="chip${sel===s.id?" on":""}" data-s="${esc(s.id)}">${esc(s.name)}<small>${n}</small></button>`}).join("");
+  const rows=cards.filter(c=>c.stores.some(id=>vis.has(id)));
   $("count").innerHTML=`共 <b>${rows.length}</b> 則優惠`+(city?`・${esc(city)}`:"");
   $("updated").textContent=updatedAt?`資料更新於 ${ago(updatedAt)}（每 3 小時自動更新）`:"";
   if(!rows.length){
@@ -56,7 +67,7 @@ function render(){
     return;
   }
   $("list").innerHTML=rows.map(d=>{
-    const s=STORES[d.store];
+    const badges=d.stores.map(id=>{const s=STORES[id];const color=/^#[0-9a-f]{3,8}$/i.test(s.color)?s.color:"#d93a26";return `<span class="brand" style="background:${color}">${esc(s.name)}</span>`}).join("");
     const left=d._end!=null?Math.round((d._end-now)/864e5):null;
     const notYet=d._start!=null&&d._start>now;
     const tags=[];
@@ -66,8 +77,7 @@ function render(){
     const reg=(Array.isArray(d.regions)&&d.regions.length?d.regions:["全台"]).join("、");
     const url=/^https:\/\//.test(d.url||"")?d.url:"";
     const period=(d.start||d.end)?`${esc(d.start||"即日起")} ～ ${esc(d.end||"售完為止")}`:d.published?`新聞發布 ${esc(d.published)}`:"期間未公布";
-    const color=/^#[0-9a-f]{3,8}$/i.test(s.color)?s.color:"#d93a26";
-    return `<article class="deal"><div class="top"><span class="brand" style="background:${color}">${esc(s.name)}</span>${tags.join("")}</div>
+    return `<article class="deal"><div class="top">${badges}${tags.join("")}</div>
       <h3>${esc(d.title)}</h3>${d.detail?`<p>${esc(d.detail)}</p>`:""}
       <div class="meta"><span>${period}</span><span>${esc(reg)}</span>${url?`<a href="${esc(url)}" target="_blank" rel="noopener">看新聞 ↗</a>`:""}</div></article>`;
   }).join("");
