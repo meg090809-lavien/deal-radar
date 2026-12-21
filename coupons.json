@@ -1,0 +1,148 @@
+{
+ "updatedAt": "2026-12-21T11:46:40+08:00",
+ "stores": {
+  "mcd": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": [
+    {
+     "title": "麥當勞買一送一！中薯、薯餅、可樂雪碧…10張優惠券限時領，加碼明太子鮭魚系列、地瓜球12/16回歸",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-16",
+     "regions": [
+      "全台"
+     ],
+     "channel": "今周刊",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbFZ5MWR0MEtHY0RSV2s0TGxTaDEtdGN0V09PYnh4Y1JvREJLeV9BejdYRUdPZVVTY3ItcGp4T09NazFLWkJWeVg0TnRObHVGU0ZBN0dLUmlfYXJPRXFwaWhLYWRYbmdlcmd2OTlfSzVfOFpaU3JRSEpHc0czQWk0bw?oc=5",
+     "codes": []
+    },
+    {
+     "title": "麥當勞中薯、薯餅買一送一！買套餐免費送炸雞腿 15大優惠券放送",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-14",
+     "regions": [
+      "全台"
+     ],
+     "channel": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CSDlPTDZ0Z21EaW5iUTUzZjJoZ2JrdWltSGF0TDJaVmFPT0ItMm4xTUZCZW9IbWhKdUNZYmtxWlVrRDFicGgzeEtONkU?oc=5",
+     "codes": []
+    },
+    {
+     "title": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一、歡樂送懶人包",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-14",
+     "regions": [
+      "全台"
+     ],
+     "channel": "TVBS新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZU1pOUxXeHg1ZEEzRVFlU1hKRVZoSFhzYWlnU1hVLXRaMUtzZGRsUEZxUmpvbS0wd3J2bDB1a2h4VDZ1cWMtUTBFM0RjQQ?oc=5",
+     "codes": []
+    }
+   ]
+  },
+  "mos": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": []
+  },
+  "kfc": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": [
+    {
+     "title": "冬至頂呱呱「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-21",
+     "regions": [
+      "全台"
+     ],
+     "channel": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BdU1SVE9CU1VnQ080UzJhVVhGazdKOTJSMHlIOTF4cndOYU54VmJNWDZ1T2Q5cXVOSURxc1o0b3hfa2ZJa1pWcWYyTG4?oc=5",
+     "codes": []
+    },
+    {
+     "title": "肯德基 紙 包 雞 買 一 送 一今天截止 代碼50550改限官網與APP訂購",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-17",
+     "regions": [
+      "全台"
+     ],
+     "channel": "蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92RHZ5SGFfYWVkRXNGdllONzlRc2xvdkhwY0pHUkJrdGlJdnRKUUJGeG5ndk5HM1N1YzM5blp4eVV2M3pzY21yUkJ1UlZqV0tsZ3c?oc=5",
+     "codes": [
+      "50550"
+     ]
+    },
+    {
+     "title": "肯德基突改規則！優惠碼50550紙包雞買一送一限線上：現場不開放",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-16",
+     "regions": [
+      "全台"
+     ],
+     "channel": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TU3llWGdlTEItSDdSdG0xRDh1R2d5NjdJT0R1MXZaWXJISkVOOVdaUktHYktqN2VPd1BhZVlyQThyY2NJbG9UNWxNd0k?oc=5",
+     "codes": [
+      "50550"
+     ]
+    }
+   ]
+  },
+  "lemon": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": []
+  },
+  "bk": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": []
+  },
+  "tkk": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": [
+    {
+     "title": "冬至頂呱呱「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-21",
+     "regions": [
+      "全台"
+     ],
+     "channel": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BdU1SVE9CU1VnQ080UzJhVVhGazdKOTJSMHlIOTF4cndOYU54VmJNWDZ1T2Q5cXVOSURxc1o0b3hfa2ZJa1pWcWYyTG4?oc=5",
+     "codes": []
+    },
+    {
+     "title": "頂呱呱「9塊炸雞桶」現省177再送85折券！吉豚屋2款冬季鍋物新上桌",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-20",
+     "regions": [
+      "全台"
+     ],
+     "channel": "經濟日報",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00Q3BWeXBITEdseWhrXzRObzhTd091WVNfMUQ5VFVlOG85clo5Y2ZreDI2b0paLVZjNm5tVDRudk9VZDQ0YzFONFVzZjh1RjZ2Vl9kVnJveFNvcUg2Nkx0UTVB0gFiQVVfeXFMTTRDcFZ5cEhMR2x5aGtfNE5vOFN3T3VZU18xRDlUVWU4bzlyWjljZmt4MjZvSlotVmM2bm1UNG52T1VkNDRjMU40VXNmOHVGNnZWX2RWcm94U29xSDY2THRRNUE?oc=5",
+     "codes": []
+    }
+   ]
+  },
+  "pizzahut": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": []
+  },
+  "dominos": {
+   "updatedAt": "2026-12-21T11:46:40+08:00",
+   "coupons": []
+  }
+ }
+}

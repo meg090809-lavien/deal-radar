@@ -49,6 +49,16 @@ main{padding:18px 16px 40px}
 .empty{background:var(--card);border:2px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mute)}
 .empty b{color:var(--ink);display:block;font-size:18px;margin-bottom:6px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.tabs{display:flex;gap:6px;margin-top:16px;flex-wrap:wrap}
+.tabs a{color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px 10px 0 0;background:rgba(255,255,255,.16);min-height:44px;display:flex;align-items:center}
+.tabs a[aria-current=page]{background:var(--yel);color:#2b1a14}
+header{padding-bottom:0}
+.code{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--soft);border:2px dashed var(--red);border-radius:10px;padding:8px 10px}
+.code b{font-size:22px;letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.code button{height:36px;padding:0 12px;font-size:14px}
+.ways{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;margin:0 0 16px;font-size:15px}
+.ways b{display:block;margin-bottom:4px}
+.ways ul{margin:0;padding-left:1.2em}
 .chip{font-size:14px;padding:6px 12px;border-radius:999px;border:2px solid var(--line);background:var(--card);cursor:pointer;color:var(--ink);height:auto;font-weight:500}
 .chip.on{border-color:var(--red);background:var(--red);color:#fff}
 .chip small{opacity:.75;margin-left:4px}
@@ -60,9 +70,11 @@ footer{color:var(--mute);font-size:13px;padding:0 16px 30px}
 <body>
 <header><div class="wrap">
   <h1>連鎖店優惠<span>雷達</span></h1>
-  <p class="sub">打開就看到麥當勞、全聯、大買家、摩斯、肯德基等連鎖店正在進行的優惠，資料每 3 小時自動從新聞收集。</p>
+  <p class="sub" style="margin-bottom:0">打開就看到麥當勞、全聯、大買家、摩斯、肯德基等連鎖店正在進行的優惠，資料每 3 小時自動從新聞收集。</p>
+  <nav class="tabs" aria-label="分頁"><a href="#deals" id="tabDeals">優惠總覽</a><a href="#coupons" id="tabCoupons">速食優惠券</a></nav>
 </div></header>
 
+<div id="dealsView">
 <div class="bar"><div class="wrap filters">
   <div><label for="city">縣市</label><select id="city"></select></div>
   <div><label for="type">店家類型</label><select id="type"></select></div>
@@ -78,8 +90,16 @@ footer{color:var(--mute);font-size:13px;padding:0 16px 30px}
   <div class="chips" id="chips"></div>
   <div class="grid" id="list"></div>
 </div></main>
+</div>
 
-<footer><div class="wrap">優惠資訊每 3 小時從 Google 新聞自動收集最近 14 天的連鎖店優惠報導，可能有遺漏或混到不相關的新聞，活動細節與期間請點「看新聞」並以店家官網、APP 或門市公告為準。多數連鎖優惠全台適用；選了縣市時，會一併顯示該縣市限定的活動。</div></footer>
+<main id="couponView" hidden><div class="wrap">
+  <div class="status"><span id="cCount">載入中…</span><span id="cUpdated"></span></div>
+  <div class="chips" id="cChips"></div>
+  <div class="ways" id="ways"></div>
+  <div class="grid" id="cList"></div>
+</div></main>
+
+<footer><div class="wrap">優惠資訊每 3 小時從 Google 新聞自動收集最近 14 天的連鎖店優惠報導，可能有遺漏或混到不相關的新聞，活動細節與期間請點「看新聞」並以店家官網、APP 或門市公告為準。多數連鎖優惠全台適用；選了縣市時，會一併顯示該縣市限定的活動。優惠碼由新聞標題自動擷取，使用前請點「看新聞」確認期限與使用方式。</div></footer>
 
 <script src="app.js"></script>
 

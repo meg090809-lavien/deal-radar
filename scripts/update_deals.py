@@ -21,6 +21,9 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 STORES_FILE = ROOT / "stores.json"
 DEALS_FILE = ROOT / "deals.json"
+COUPONS_FILE = ROOT / "coupons.json"
+# fast-food chains shown on the coupon tab
+COUPON_STORES = ["mcd", "mos", "kfc", "lemon", "bk", "tkk", "pizzahut", "dominos"]
 TZ = ZoneInfo("Asia/Taipei")
 KEEP_DAYS = 14
 MAX_PER_STORE = 10
@@ -43,6 +46,8 @@ FOREIGN_SOURCES = re.compile(
 )
 FOREIGN_DOMAINS = re.compile(r"\.(hk|mo|cn|sg|my|jp|kr)(/|$)|hk01\.com|am730|ulifestyle|dotdotnews|mytvsuper|worldjournal|stheadline|mingpao|hket|hkbt|wenweipo|takungpao|on\.cc|zaobao", re.I)
 SIMILAR = 0.45
+COUPON_WORDS = re.compile(r"券|優惠碼|代碼|序號|折扣碼|兌換碼")
+CODE_RE = re.compile(r"(?:代碼|優惠碼|折扣碼|兌換碼|序號|輸入)\s*[「『\"“：:]?\s*([A-Za-z0-9]{4,10})|[「『]([0-9]{5})[」』]")
 
 
 def bigrams(text: str) -> set[str]:
@@ -120,22 +125,28 @@ def to_deal(item: dict) -> dict:
     }
 
 
-def deals_for(store: dict, cutoff: datetime) -> list[dict]:
+def deals_for(store: dict, cutoff: datetime, coupons: bool = False) -> list[dict]:
     keywords = store.get("keywords") or [store["name"]]
-    query = "(" + " OR ".join(f'"{k}"' for k in keywords) + ") (優惠 OR 買一送一 OR 特價 OR 折扣 OR 限定)"
+    words = "(優惠券 OR 折價券 OR 優惠碼 OR 優惠代碼 OR 兌換券 OR 序號)" if coupons else "(優惠 OR 買一送一 OR 特價 OR 折扣 OR 限定)"
+    query = "(" + " OR ".join(f'"{k}"' for k in keywords) + ") " + words
+    wanted = COUPON_WORDS if coupons else DEAL_WORDS
     items = parse_items(fetch(rss_url(query)))
     seen, out = [], []
     for it in sorted(items, key=lambda x: x["when"], reverse=True):
         t = it["title"]
         if it["when"] < cutoff or not any(k.lower() in t.lower() for k in keywords):
             continue
-        if not DEAL_WORDS.search(t) or NOT_DEALS.search(t) or NOT_TAIWAN.search(t):
+        if not wanted.search(t) or NOT_DEALS.search(t) or NOT_TAIWAN.search(t):
             continue
         grams = bigrams(t)
         if any(similar(grams, g) for g in seen):  # same story from another outlet
             continue
         seen.append(grams)
-        out.append(to_deal(it))
+        deal = to_deal(it)
+        if coupons:
+            codes = [a or b for a, b in CODE_RE.findall(t)]
+            deal["codes"] = list(dict.fromkeys(c for c in codes if c))[:4]
+        out.append(deal)
         if len(out) >= MAX_PER_STORE:
             break
     return out
@@ -170,6 +181,29 @@ def main() -> int:
     for v in result.values():
         v["deals"] = [d for d in v.get("deals", [])
                       if (d.get("published") or d.get("end") or "9999") >= keep_from]
+
+    # coupon tab
+    by_id = {s["id"]: s for t in types for s in t["stores"]}
+    old_c = {}
+    if COUPONS_FILE.exists():
+        old_c = json.loads(COUPONS_FILE.read_text(encoding="utf-8")).get("stores", {})
+    coupons = dict(old_c)
+    for sid in COUPON_STORES:
+        s = by_id.get(sid)
+        if not s:
+            continue
+        try:
+            found = deals_for(s, cutoff, coupons=True)
+        except Exception as e:
+            print(f"{s['name']} coupons: failed, keeping previous data ({e})", flush=True)
+            continue
+        coupons[sid] = {"updatedAt": stamp, "coupons": found}
+        print(f"{s['name']} coupons: {len(found)}", flush=True)
+        time.sleep(1.5)
+    for v in coupons.values():
+        v["coupons"] = [d for d in v.get("coupons", []) if (d.get("published") or "9999") >= keep_from]
+    COUPONS_FILE.write_text(json.dumps({"updatedAt": stamp, "stores": coupons}, ensure_ascii=False, indent=1),
+                            encoding="utf-8")
 
     DEALS_FILE.write_text(json.dumps({"updatedAt": stamp, "stores": result}, ensure_ascii=False, indent=1),
                           encoding="utf-8")

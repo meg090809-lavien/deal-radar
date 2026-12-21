@@ -36,6 +36,14 @@
     ]
    },
    {
+    "id": "lemon",
+    "name": "樂檸漢堡",
+    "color": "#d99a00",
+    "keywords": [
+     "樂檸"
+    ]
+   },
+   {
     "id": "tkk",
     "name": "頂呱呱",
     "color": "#c0392b",
