@@ -29,7 +29,9 @@ function allDeals(){
     for(const x of d.deals){
       const end=dayNum(x.end);
       if(end!=null&&end<now)continue;
-      out.push({...x,store:id,_end:end,_start:dayNum(x.start)});
+      const pub=dayNum(x.published);
+      if(end==null&&pub!=null&&now-pub>14*864e5)continue;
+      out.push({...x,store:id,_end:end,_start:dayNum(x.start),_pub:pub});
     }
   }
   return out;
@@ -46,9 +48,9 @@ function render(){
   });
   const t=$("type").value,sel=$("store").value;
   $("chips").innerHTML=Object.values(STORES).filter(s=>!t||s.type===t).map(s=>{const n=base.filter(d=>d.store===s.id).length;return `<button type="button" class="chip${sel===s.id?" on":""}" data-s="${esc(s.id)}">${esc(s.name)}<small>${n}</small></button>`}).join("");
-  const rows=base.filter(d=>vis.has(d.store)).sort((a,b)=>(a._end??9e15)-(b._end??9e15));
+  const rows=base.filter(d=>vis.has(d.store)).sort((a,b)=>(a._end??9e15-(a._pub??0))-(b._end??9e15-(b._pub??0)));
   $("count").innerHTML=`共 <b>${rows.length}</b> 則優惠`+(city?`・${esc(city)}`:"");
-  $("updated").textContent=updatedAt?`資料更新於 ${ago(updatedAt)}（每天自動更新）`:"";
+  $("updated").textContent=updatedAt?`資料更新於 ${ago(updatedAt)}（每 3 小時自動更新）`:"";
   if(!rows.length){
     $("list").innerHTML=`<div class="empty" style="grid-column:1/-1"><b>${loadError?"資料載入失敗":updatedAt?"目前沒有符合條件的優惠":"還沒有優惠資料"}</b>${loadError?"請重新整理頁面再試一次。":updatedAt?"換個縣市、類型或關鍵字看看。":"第一次自動更新完成後就會出現。"}</div>`;
     return;
@@ -63,7 +65,7 @@ function render(){
     if(d.channel)tags.push(`<span class="tag">${esc(d.channel)}</span>`);
     const reg=(Array.isArray(d.regions)&&d.regions.length?d.regions:["全台"]).join("、");
     const url=/^https:\/\//.test(d.url||"")?d.url:"";
-    const period=(d.start||d.end)?`${esc(d.start||"即日起")} ～ ${esc(d.end||"售完為止")}`:"期間未公布";
+    const period=(d.start||d.end)?`${esc(d.start||"即日起")} ～ ${esc(d.end||"售完為止")}`:d.published?`新聞發布 ${esc(d.published)}`:"期間未公布";
     const color=/^#[0-9a-f]{3,8}$/i.test(s.color)?s.color:"#d93a26";
     return `<article class="deal"><div class="top"><span class="brand" style="background:${color}">${esc(s.name)}</span>${tags.join("")}</div>
       <h3>${esc(d.title)}</h3>${d.detail?`<p>${esc(d.detail)}</p>`:""}

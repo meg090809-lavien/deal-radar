@@ -2,8 +2,8 @@ name: 更新優惠資料
 
 on:
   schedule:
-    - cron: "17 22 * * *"   # 每天台灣時間早上 6:17
-  workflow_dispatch:         # 也可以在 Actions 頁面手動執行
+    - cron: "43 */3 * * *"   # 每 3 小時
+  workflow_dispatch:          # 也可以在 Actions 頁面手動執行
 
 permissions:
   contents: write
@@ -15,17 +15,13 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - name: 搜尋並整理優惠
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          DEALS_MODEL: ${{ vars.DEALS_MODEL }}   # 留空就用預設模型
+      - name: 收集優惠新聞
         run: python scripts/update_deals.py
       - name: 儲存結果
         run: |

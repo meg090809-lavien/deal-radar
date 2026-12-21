@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>連鎖店優惠雷達</title>
-<meta name="description" content="一個追蹤台灣連鎖店優惠的小工具，涵蓋速食、超市量販、便利商店、咖啡、手搖飲料、餐廳與藥妝。每天自動用網路搜尋整理目前進行中的優惠，可依縣市、店家類型與店家下拉選單篩選，並附上資料來源連結。類似優惠懶人包、DM 整理或省錢情報看板。">
+<meta name="description" content="一個追蹤台灣連鎖店優惠的小工具，涵蓋速食、超市量販、便利商店、咖啡、手搖飲料、餐廳與藥妝。每 3 小時自動從新聞收集最近的優惠報導，可依縣市、店家類型與店家下拉選單篩選，並附上資料來源連結。類似優惠懶人包、DM 整理或省錢情報看板。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
@@ -60,7 +60,7 @@ footer{color:var(--mute);font-size:13px;padding:0 16px 30px}
 <body>
 <header><div class="wrap">
   <h1>連鎖店優惠<span>雷達</span></h1>
-  <p class="sub">打開就看到麥當勞、全聯、大買家、摩斯、肯德基等連鎖店正在進行的優惠，資料每天自動上網整理。</p>
+  <p class="sub">打開就看到麥當勞、全聯、大買家、摩斯、肯德基等連鎖店正在進行的優惠，資料每 3 小時自動從新聞收集。</p>
 </div></header>
 
 <div class="bar"><div class="wrap filters">
@@ -79,7 +79,7 @@ footer{color:var(--mute);font-size:13px;padding:0 16px 30px}
   <div class="grid" id="list"></div>
 </div></main>
 
-<footer><div class="wrap">優惠內容每天由 Claude 搜尋網路新聞與官方公告自動整理，可能有遺漏或變動，使用前請以店家官網、APP 或門市公告為準。多數連鎖優惠全台適用；選了縣市時，會一併顯示該縣市限定的活動。</div></footer>
+<footer><div class="wrap">優惠資訊每 3 小時從 Google 新聞自動收集最近 14 天的連鎖店優惠報導，可能有遺漏或混到不相關的新聞，活動細節與期間請點「看新聞」並以店家官網、APP 或門市公告為準。多數連鎖優惠全台適用；選了縣市時，會一併顯示該縣市限定的活動。</div></footer>
 
 <script src="app.js"></script>
 

@@ -1,34 +1,20 @@
 # 連鎖店優惠雷達
 
-一個獨立的網頁，整理台灣連鎖店（速食、超市量販、便利商店、咖啡、手搖飲料、餐廳、藥妝）目前進行中的優惠，可依縣市、店家類型、店家篩選。
+一個完全免費的獨立網頁，收集台灣連鎖店（速食、超市量販、便利商店、咖啡、手搖飲料、餐廳、藥妝，共 54 家）最近 14 天的優惠新聞，可以依縣市、店家類型、店家篩選。
 
-- **網頁**：`index.html` + `app.js`，放在 GitHub Pages，打開時只讀 `deals.json`，不會呼叫任何 AI，也不花錢。
-- **自動更新**：GitHub Actions 每天台灣時間早上 6:17 執行 `scripts/update_deals.py`，用 Claude API 的網路搜尋整理優惠，結果寫回 `deals.json`。
-- **店家清單**：`stores.json`，要增減店家改這個檔就好，網頁和更新程式都會讀它。
+- **不花錢**：不用 AI、不用任何金鑰或付費服務。網頁放在 GitHub Pages，自動更新用 GitHub Actions，公開儲存庫都免費。
+- **自動更新**：GitHub Actions 每 3 小時執行一次 `scripts/update_deals.py`，用 Google 新聞的 RSS 搜尋每家店的優惠報導，留下標題有提到店名和優惠字眼（買一送一、特價、折扣、第二杯等）的新聞，寫回 `deals.json`。
+- **網頁**：`index.html` + `app.js`，打開時只讀 `deals.json`。標題提到縣市（例如「台中限定」）的新聞會歸到該縣市，其他算全台。
+- **店家清單**：`stores.json`，要增減店家或調整搜尋關鍵字改這個檔就好。
 
-## 第一次設定（約 10 分鐘）
+## 第一次設定（約 5 分鐘）
 
-1. **申請 Claude API 金鑰**
-   到 <https://platform.claude.com>（Claude Console，跟 claude.ai 是不同帳號）註冊、儲值，在 API Keys 頁面建立一把金鑰。
-   建議在 Console 的 Limits 設定每月花費上限，避免意外超支。
-2. **把金鑰放進 GitHub**
-   儲存庫 → Settings → Secrets and variables → Actions → New repository secret
-   名稱填 `ANTHROPIC_API_KEY`，值貼上金鑰。
-3. **開啟 GitHub Pages**
-   儲存庫 → Settings → Pages → Source 選 *Deploy from a branch*，Branch 選 `main`、資料夾 `/ (root)`，按 Save。
-   一兩分鐘後網址會出現在同一頁，格式是 `https://<你的帳號>.github.io/<儲存庫名稱>/`。
-4. **先手動跑一次更新**
-   儲存庫 → Actions → 「更新優惠資料」 → Run workflow。大約 10–30 分鐘跑完，之後每天會自動執行。
+1. **把儲存庫設成公開（Public）**：免費帳號只有公開儲存庫能免費使用 GitHub Pages。
+2. **開啟 GitHub Pages**：儲存庫 → Settings → Pages → Source 選 *Deploy from a branch*，Branch 選 `main`、資料夾 `/ (root)`，按 Save。一兩分鐘後網址會出現在同一頁，格式是 `https://<你的帳號>.github.io/<儲存庫名稱>/`。
+3. **先手動跑一次更新**：儲存庫 → Actions → 「更新優惠資料」 → Run workflow，幾分鐘就會跑完。之後每 3 小時會自動執行。
 
-## 費用
+## 限制
 
-API 按用量付費，跟 Claude 訂閱（claude.ai）的額度分開計算。每次全部更新是 14 組搜尋，用預設模型 Claude Opus 5.5 時，粗估每次約 2–6 美元，實際以 Console 的用量報表為準。
-
-想省錢可以：
-
-- **換便宜的模型**：Settings → Secrets and variables → Actions → Variables → New repository variable，名稱 `DEALS_MODEL`，值填 `claude-sonnet-5-5`（約一半價格）或 `claude-haiku-5-5`（便宜很多，但整理品質會差一些）。
-- **降低更新頻率**：把 `.github/workflows/update-deals.yml` 裡的 `cron: "17 22 * * *"` 改成 `"17 22 */2 * *"`（每兩天）或 `"17 22 * * 1,4"`（每週一、四）。
-
-## 注意
-
-優惠是 AI 從網路新聞與官方公告整理的，可能有遺漏或錯誤，使用前請點卡片上的「來源」確認。
+- 卡片顯示的是新聞標題和發布日期，不會整理出活動起訖日期，細節請點「看新聞」。
+- 只靠關鍵字篩選，偶爾會混到不相關的新聞，也可能漏掉只在店家 APP 公告、沒上新聞的優惠。
+- 公開儲存庫如果 60 天沒有任何動靜，GitHub 會暫停排程；本工具每次更新都會提交資料，通常不會發生。如果被暫停，到 Actions 頁面重新啟用即可。

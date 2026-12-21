@@ -6,37 +6,58 @@
    {
     "id": "mcd",
     "name": "麥當勞",
-    "color": "#da291c"
+    "color": "#da291c",
+    "keywords": [
+     "麥當勞"
+    ]
    },
    {
     "id": "kfc",
     "name": "肯德基",
-    "color": "#a3080c"
+    "color": "#a3080c",
+    "keywords": [
+     "肯德基"
+    ]
    },
    {
     "id": "mos",
     "name": "摩斯漢堡",
-    "color": "#007a3d"
+    "color": "#007a3d",
+    "keywords": [
+     "摩斯"
+    ]
    },
    {
     "id": "bk",
     "name": "漢堡王",
-    "color": "#d35400"
+    "color": "#d35400",
+    "keywords": [
+     "漢堡王"
+    ]
    },
    {
     "id": "tkk",
     "name": "頂呱呱",
-    "color": "#c0392b"
+    "color": "#c0392b",
+    "keywords": [
+     "頂呱呱"
+    ]
    },
    {
     "id": "pizzahut",
     "name": "必勝客",
-    "color": "#b3001b"
+    "color": "#b3001b",
+    "keywords": [
+     "必勝客"
+    ]
    },
    {
     "id": "dominos",
     "name": "達美樂",
-    "color": "#006491"
+    "color": "#006491",
+    "keywords": [
+     "達美樂"
+    ]
    }
   ]
  },
@@ -47,32 +68,51 @@
    {
     "id": "pxmart",
     "name": "全聯",
-    "color": "#0058a3"
+    "color": "#0058a3",
+    "keywords": [
+     "全聯"
+    ]
    },
    {
     "id": "savesafe",
     "name": "大買家",
-    "color": "#e4002b"
+    "color": "#e4002b",
+    "keywords": [
+     "大買家"
+    ]
    },
    {
     "id": "carrefour",
     "name": "家樂福",
-    "color": "#004e9e"
+    "color": "#004e9e",
+    "keywords": [
+     "家樂福"
+    ]
    },
    {
     "id": "costco",
     "name": "好市多",
-    "color": "#005daa"
+    "color": "#005daa",
+    "keywords": [
+     "好市多",
+     "Costco"
+    ]
    },
    {
     "id": "simple",
     "name": "美廉社",
-    "color": "#e95513"
+    "color": "#e95513",
+    "keywords": [
+     "美廉社"
+    ]
    },
    {
     "id": "rtmart",
     "name": "大潤發",
-    "color": "#d0021b"
+    "color": "#d0021b",
+    "keywords": [
+     "大潤發"
+    ]
    }
   ]
  },
@@ -83,22 +123,39 @@
    {
     "id": "seven",
     "name": "7-ELEVEN",
-    "color": "#008163"
+    "color": "#008163",
+    "keywords": [
+     "7-ELEVEN",
+     "7-11",
+     "小七",
+     "統一超商"
+    ]
    },
    {
     "id": "family",
     "name": "全家",
-    "color": "#00a0e9"
+    "color": "#00a0e9",
+    "keywords": [
+     "全家便利商店",
+     "全家"
+    ]
    },
    {
     "id": "hilife",
     "name": "萊爾富",
-    "color": "#d7000f"
+    "color": "#d7000f",
+    "keywords": [
+     "萊爾富"
+    ]
    },
    {
     "id": "okmart",
     "name": "OK超商",
-    "color": "#e60012"
+    "color": "#e60012",
+    "keywords": [
+     "OK超商",
+     "OKmart"
+    ]
    }
   ]
  },
@@ -109,22 +166,34 @@
    {
     "id": "starbucks",
     "name": "星巴克",
-    "color": "#00704a"
+    "color": "#00704a",
+    "keywords": [
+     "星巴克"
+    ]
    },
    {
     "id": "louisa",
     "name": "路易莎",
-    "color": "#5a3e2b"
+    "color": "#5a3e2b",
+    "keywords": [
+     "路易莎"
+    ]
    },
    {
     "id": "85c",
     "name": "85度C",
-    "color": "#8b1a2b"
+    "color": "#8b1a2b",
+    "keywords": [
+     "85度C"
+    ]
    },
    {
     "id": "cama",
     "name": "cama café",
-    "color": "#3d2b1f"
+    "color": "#3d2b1f",
+    "keywords": [
+     "cama"
+    ]
    }
   ]
  },
@@ -135,122 +204,198 @@
    {
     "id": "50lan",
     "name": "50嵐",
-    "color": "#1f5fa8"
+    "color": "#1f5fa8",
+    "keywords": [
+     "50嵐"
+    ]
    },
    {
     "id": "chingshin",
     "name": "清心福全",
-    "color": "#e86a10"
+    "color": "#e86a10",
+    "keywords": [
+     "清心福全",
+     "清心"
+    ]
    },
    {
     "id": "coco",
     "name": "CoCo都可",
-    "color": "#d81e5b"
+    "color": "#d81e5b",
+    "keywords": [
+     "CoCo都可",
+     "CoCo"
+    ]
    },
    {
     "id": "milkshop",
     "name": "迷客夏",
-    "color": "#2e7d32"
+    "color": "#2e7d32",
+    "keywords": [
+     "迷客夏"
+    ]
    },
    {
     "id": "kebuke",
     "name": "可不可熟成紅茶",
-    "color": "#1d3c34"
+    "color": "#1d3c34",
+    "keywords": [
+     "可不可"
+    ]
    },
    {
     "id": "wootea",
     "name": "五桐號",
-    "color": "#c62828"
+    "color": "#c62828",
+    "keywords": [
+     "五桐號"
+    ]
    },
    {
     "id": "macu",
     "name": "麻古茶坊",
-    "color": "#f39c12"
+    "color": "#f39c12",
+    "keywords": [
+     "麻古"
+    ]
    },
    {
     "id": "truedan",
     "name": "珍煮丹",
-    "color": "#3e2723"
+    "color": "#3e2723",
+    "keywords": [
+     "珍煮丹"
+    ]
    },
    {
     "id": "hechaloh",
     "name": "鶴茶樓",
-    "color": "#0f4c5c"
+    "color": "#0f4c5c",
+    "keywords": [
+     "鶴茶樓"
+    ]
    },
    {
     "id": "tp_tea",
     "name": "茶湯會",
-    "color": "#7c4a1e"
+    "color": "#7c4a1e",
+    "keywords": [
+     "茶湯會"
+    ]
    },
    {
     "id": "dayungs",
     "name": "大苑子",
-    "color": "#e65100"
+    "color": "#e65100",
+    "keywords": [
+     "大苑子"
+    ]
    },
    {
     "id": "yimuday",
     "name": "一沐日",
-    "color": "#00897b"
+    "color": "#00897b",
+    "keywords": [
+     "一沐日"
+    ]
    },
    {
     "id": "dejeng",
     "name": "得正",
-    "color": "#263238"
+    "color": "#263238",
+    "keywords": [
+     "得正"
+    ]
    },
    {
     "id": "chunshuitang",
     "name": "春水堂",
-    "color": "#8d6e63"
+    "color": "#8d6e63",
+    "keywords": [
+     "春水堂"
+    ]
    },
    {
     "id": "guiji",
     "name": "龜記",
-    "color": "#2e4057"
+    "color": "#2e4057",
+    "keywords": [
+     "龜記"
+    ]
    },
    {
     "id": "comebuy",
     "name": "COMEBUY",
-    "color": "#e91e63"
+    "color": "#e91e63",
+    "keywords": [
+     "COMEBUY"
+    ]
    },
    {
     "id": "chatime",
     "name": "日出茶太",
-    "color": "#6a1b9a"
+    "color": "#6a1b9a",
+    "keywords": [
+     "日出茶太",
+     "茶太"
+    ]
    },
    {
     "id": "laolai",
     "name": "老賴茶棧",
-    "color": "#a1887f"
+    "color": "#a1887f",
+    "keywords": [
+     "老賴茶棧",
+     "老賴"
+    ]
    },
    {
     "id": "wanpo",
     "name": "萬波島嶼紅茶",
-    "color": "#1565c0"
+    "color": "#1565c0",
+    "keywords": [
+     "萬波"
+    ]
    },
    {
     "id": "unocha",
     "name": "烏弄",
-    "color": "#5d4037"
+    "color": "#5d4037",
+    "keywords": [
+     "烏弄"
+    ]
    },
    {
     "id": "xianhedao",
     "name": "先喝道",
-    "color": "#b71c1c"
+    "color": "#b71c1c",
+    "keywords": [
+     "先喝道"
+    ]
    },
    {
     "id": "gongcha",
     "name": "貢茶",
-    "color": "#8e0000"
+    "color": "#8e0000",
+    "keywords": [
+     "貢茶"
+    ]
    },
    {
     "id": "chicha",
     "name": "吃茶三千",
-    "color": "#455a64"
+    "color": "#455a64",
+    "keywords": [
+     "吃茶三千"
+    ]
    },
    {
     "id": "sharetea",
     "name": "歇腳亭",
-    "color": "#00695c"
+    "color": "#00695c",
+    "keywords": [
+     "歇腳亭"
+    ]
    }
   ]
  },
@@ -261,32 +406,51 @@
    {
     "id": "wowprime",
     "name": "王品集團",
-    "color": "#7b1e3c"
+    "color": "#7b1e3c",
+    "keywords": [
+     "王品"
+    ]
    },
    {
     "id": "thaitown",
     "name": "瓦城",
-    "color": "#b07d1a"
+    "color": "#b07d1a",
+    "keywords": [
+     "瓦城"
+    ]
    },
    {
     "id": "sushiexpress",
     "name": "爭鮮",
-    "color": "#d32f2f"
+    "color": "#d32f2f",
+    "keywords": [
+     "爭鮮"
+    ]
    },
    {
     "id": "kura",
     "name": "藏壽司",
-    "color": "#1b3a6b"
+    "color": "#1b3a6b",
+    "keywords": [
+     "藏壽司"
+    ]
    },
    {
     "id": "sushiro",
     "name": "壽司郎",
-    "color": "#c8102e"
+    "color": "#c8102e",
+    "keywords": [
+     "壽司郎"
+    ]
    },
    {
     "id": "eatogether",
     "name": "饗賓集團",
-    "color": "#6d4c41"
+    "color": "#6d4c41",
+    "keywords": [
+     "饗賓",
+     "饗食天堂"
+    ]
    }
   ]
  },
@@ -297,17 +461,26 @@
    {
     "id": "watsons",
     "name": "屈臣氏",
-    "color": "#00a0af"
+    "color": "#00a0af",
+    "keywords": [
+     "屈臣氏"
+    ]
    },
    {
     "id": "cosmed",
     "name": "康是美",
-    "color": "#e4007f"
+    "color": "#e4007f",
+    "keywords": [
+     "康是美"
+    ]
    },
    {
     "id": "poya",
     "name": "寶雅",
-    "color": "#e6007e"
+    "color": "#e6007e",
+    "keywords": [
+     "寶雅"
+    ]
    }
   ]
  }

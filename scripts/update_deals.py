@@ -1,112 +1,115 @@
-"""Search the web for current chain-store deals in Taiwan and write deals.json.
+"""Collect recent chain-store deal news in Taiwan and write deals.json.
 
-Runs on a schedule in GitHub Actions. Needs ANTHROPIC_API_KEY in the environment.
-Each run asks Claude (with the web search tool) about a few stores at a time,
-keeps the previous data for any group that fails, and drops expired deals.
+Free: uses only Python's standard library and Google News RSS search, no API key.
+Runs on a schedule in GitHub Actions. For each store it searches recent news
+mentioning the store plus a deal word, keeps headlines that name the store and
+look like a promotion, and drops anything older than KEEP_DAYS.
 """
 
 import json
-import os
 import re
 import sys
-from datetime import datetime
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
-
-import anthropic
 
 ROOT = Path(__file__).resolve().parent.parent
 STORES_FILE = ROOT / "stores.json"
 DEALS_FILE = ROOT / "deals.json"
 TZ = ZoneInfo("Asia/Taipei")
-MODEL = os.environ.get("DEALS_MODEL") or "claude-opus-5-5"
-GROUP_SIZE = 5
-MAX_SEARCHES_PER_GROUP = 6
-MAX_DEALS_PER_STORE = 8
+KEEP_DAYS = 14
+MAX_PER_STORE = 10
+
+DEAL_WORDS = re.compile(
+    r"優惠|買一送一|買1送1|買\d+送\d+|第二杯|第2杯|半價|折|特價|下殺|免費|送|限定|限時|"
+    r"開賣|新品|會員日|會員|DM|檔期|促銷|好康|快閃|聯名|福袋|點數|抽獎|\d+元|現省|加價購"
+)
+NOT_DEALS = re.compile(r"股價|營收|財報|股東|裁員|罷工|食安|下架|召回|車禍|搶案|火警|命案|判決|起訴|罰款|開罰")
+CITIES = ["基隆市", "臺北市", "新北市", "桃園市", "新竹市", "新竹縣", "苗栗縣", "臺中市", "彰化縣", "南投縣",
+          "雲林縣", "嘉義市", "嘉義縣", "臺南市", "高雄市", "屏東縣", "宜蘭縣", "花蓮縣", "臺東縣", "澎湖縣",
+          "金門縣", "連江縣"]
+# short forms that appear in headlines, e.g. 北市, 台中
+CITY_HINTS = {c: [c, c.replace("臺", "台"), c[:-1].replace("臺", "台"), c[:-1]] for c in CITIES}
+CITY_HINTS["臺北市"] += ["北市"]
+CITY_HINTS["新北市"] = ["新北"]
+CITY_HINTS["新竹市"] = ["新竹市"]
+CITY_HINTS["新竹縣"] = ["新竹縣", "竹北"]
+CITY_HINTS["嘉義市"] = ["嘉義市"]
+CITY_HINTS["嘉義縣"] = ["嘉義縣"]
 
 
-def today() -> str:
-    return datetime.now(TZ).strftime("%Y-%m-%d")
+def rss_url(query: str) -> str:
+    q = urllib.parse.quote(f"{query} when:{KEEP_DAYS}d")
+    return f"https://news.google.com/rss/search?q={q}&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
 
 
-def build_prompt(names: list[str], date: str) -> str:
-    joined = "、".join(names)
-    return f"""今天是 {date}（台灣時間）。請用網路搜尋，整理台灣以下連鎖店「目前進行中或 14 天內即將開始」的優惠活動（買一送一、折價券、APP 優惠、會員日、檔期 DM 特價、聯名、限時特價等）：{joined}。
-優先參考店家官網、官方 APP／社群公告，以及近兩週的新聞或優惠懶人包。
-規則：
-- 只收錄結束日期在 {date} 當天或之後的活動；找不到日期但確定仍進行中的可收錄，日期欄留空字串。不要收錄去年或已結束的活動。
-- 每家店最多 6 則，挑最實用的；查不到就給空陣列，不要編造。
-- 日期用 YYYY-MM-DD。regions 用陣列：全台適用寫 ["全台"]，地區限定則寫縣市名（如 "臺中市"）。
-- url 必須是你實際看到的 https 網址。
-最後只輸出一個 JSON 物件，不要其他文字，格式：
-{{"stores":{{"店名":[{{"title":"短標題，例：大薯買一送一","detail":"一兩句重點，含價格、條件","start":"2026-12-15","end":"2026-12-21","regions":["全台"],"channel":"APP／門市／外送 等","url":"https://..."}}]}}}}
-店名請完全使用：{joined}。"""
+def fetch(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (deal-radar RSS reader)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
 
 
-def ask_claude(client: anthropic.Anthropic, prompt: str) -> str:
-    """Run one request with web search, resuming paused turns, and return the final text."""
-    messages = [{"role": "user", "content": prompt}]
-    for _ in range(5):
-        response = client.beta.messages.create(
-            model=MODEL,
-            max_tokens=16000,
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
-            output_config={"effort": "low"},
-            tools=[{
-                "type": "web_search_20260318",
-                "name": "web_search",
-                "max_uses": MAX_SEARCHES_PER_GROUP,
-                "user_location": {"type": "approximate", "country": "TW", "timezone": "Asia/Taipei"},
-            }],
-            messages=messages,
-        )
-        if response.stop_reason == "pause_turn":
-            messages.append({"role": "assistant", "content": response.content})
+def parse_items(xml_bytes: bytes) -> list[dict]:
+    root = ET.fromstring(xml_bytes)
+    items = []
+    for it in root.iter("item"):
+        title = (it.findtext("title") or "").strip()
+        link = (it.findtext("link") or "").strip()
+        source = (it.findtext("source") or "").strip()
+        pub = it.findtext("pubDate") or ""
+        try:
+            when = parsedate_to_datetime(pub).astimezone(TZ)
+        except (TypeError, ValueError):
             continue
-        if response.stop_reason == "refusal":
-            raise RuntimeError("Claude declined this request")
-        return "".join(b.text for b in response.content if b.type == "text")
-    raise RuntimeError("search did not finish after several resumes")
+        # Google News titles end with " - 媒體名稱"
+        if source and title.endswith(" - " + source):
+            title = title[: -len(source) - 3].strip()
+        items.append({"title": title, "url": link, "source": source, "when": when})
+    return items
 
 
-def parse_json(text: str) -> dict:
-    text = text.strip()
-    fence = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.S)
-    if fence:
-        text = fence.group(1)
-    else:
-        start, end = text.find("{"), text.rfind("}")
-        if start < 0 or end < start:
-            raise ValueError("no JSON object in reply")
-        text = text[start:end + 1]
-    value = json.loads(text)
-    if not isinstance(value, dict):
-        raise ValueError("reply is not a JSON object")
-    return value
+def regions_of(title: str) -> list[str]:
+    found = [c for c, hints in CITY_HINTS.items() if any(h in title for h in hints)]
+    return found or ["全台"]
 
 
-def clean_deal(raw: dict) -> dict | None:
-    if not isinstance(raw, dict) or not raw.get("title"):
-        return None
-    regions = raw.get("regions")
-    if not isinstance(regions, list) or not regions:
-        regions = ["全台"]
-    url = str(raw.get("url") or "")
+def to_deal(item: dict) -> dict:
     return {
-        "title": str(raw["title"])[:80],
-        "detail": str(raw.get("detail") or "")[:240],
-        "start": str(raw.get("start") or "")[:10],
-        "end": str(raw.get("end") or "")[:10],
-        "regions": [str(r)[:10] for r in regions][:10],
-        "channel": str(raw.get("channel") or "")[:30],
-        "url": url[:500] if url.startswith("https://") else "",
+        "title": item["title"][:120],
+        "detail": "",
+        "start": "",
+        "end": "",
+        "published": item["when"].strftime("%Y-%m-%d"),
+        "regions": regions_of(item["title"]),
+        "channel": item["source"][:30] or "新聞",
+        "url": item["url"] if item["url"].startswith("https://") else "",
     }
 
 
-def not_expired(deal: dict, date: str) -> bool:
-    end = deal.get("end") or ""
-    return not re.fullmatch(r"\d{4}-\d{2}-\d{2}", end) or end >= date
+def deals_for(store: dict, cutoff: datetime) -> list[dict]:
+    keywords = store.get("keywords") or [store["name"]]
+    query = "(" + " OR ".join(f'"{k}"' for k in keywords) + ") (優惠 OR 買一送一 OR 特價 OR 折扣 OR 限定)"
+    items = parse_items(fetch(rss_url(query)))
+    seen, out = set(), []
+    for it in sorted(items, key=lambda x: x["when"], reverse=True):
+        t = it["title"]
+        if it["when"] < cutoff or not any(k.lower() in t.lower() for k in keywords):
+            continue
+        if not DEAL_WORDS.search(t) or NOT_DEALS.search(t):
+            continue
+        key = re.sub(r"\W", "", t)[:30]
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(to_deal(it))
+        if len(out) >= MAX_PER_STORE:
+            break
+    return out
 
 
 def main() -> int:
@@ -114,48 +117,35 @@ def main() -> int:
     old = {}
     if DEALS_FILE.exists():
         old = json.loads(DEALS_FILE.read_text(encoding="utf-8")).get("stores", {})
+    now = datetime.now(TZ)
+    cutoff = now - timedelta(days=KEEP_DAYS)
+    stamp = now.isoformat(timespec="seconds")
+    result = dict(old)
+    failures = total = 0
 
-    client = anthropic.Anthropic()
-    date = today()
-    now = datetime.now(TZ).isoformat(timespec="seconds")
-    result = {sid: v for sid, v in old.items()}
-    failures = 0
-
-    groups = []
     for t in types:
-        stores = t["stores"]
-        for i in range(0, len(stores), GROUP_SIZE):
-            groups.append(stores[i:i + GROUP_SIZE])
+        for s in t["stores"]:
+            total += 1
+            try:
+                deals = deals_for(s, cutoff)
+            except Exception as e:  # network or feed problem: keep what we had
+                failures += 1
+                print(f"{s['name']}: failed, keeping previous data ({e})", flush=True)
+                continue
+            result[s["id"]] = {"updatedAt": stamp, "deals": deals}
+            print(f"{s['name']}: {len(deals)}", flush=True)
+            time.sleep(1.5)  # be gentle with the feed
 
-    for n, group in enumerate(groups, 1):
-        names = [s["name"] for s in group]
-        print(f"[{n}/{len(groups)}] {'、'.join(names)}", flush=True)
-        try:
-            reply = parse_json(ask_claude(client, build_prompt(names, date)))
-            found = reply.get("stores") if isinstance(reply.get("stores"), dict) else {}
-        except (anthropic.APIError, ValueError, RuntimeError) as e:
-            failures += 1
-            print(f"  failed, keeping previous data: {e}", flush=True)
-            continue
-        for s in group:
-            deals = found.get(s["name"])
-            if not isinstance(deals, list):
-                key = next((k for k in found if s["name"] in k or k in s["name"]), None)
-                deals = found.get(key) if key else []
-            cleaned = [d for d in (clean_deal(x) for x in (deals or [])[:MAX_DEALS_PER_STORE]) if d]
-            result[s["id"]] = {"updatedAt": now, "deals": cleaned}
-            print(f"  {s['name']}: {len(cleaned)} deals", flush=True)
-
-    # drop expired deals everywhere, including stores kept from earlier runs
+    # drop old items everywhere, including stores kept from earlier runs
+    keep_from = cutoff.strftime("%Y-%m-%d")
     for v in result.values():
-        v["deals"] = [d for d in v.get("deals", []) if not_expired(d, date)]
+        v["deals"] = [d for d in v.get("deals", [])
+                      if (d.get("published") or d.get("end") or "9999") >= keep_from]
 
-    DEALS_FILE.write_text(
-        json.dumps({"updatedAt": now, "stores": result}, ensure_ascii=False, indent=1),
-        encoding="utf-8",
-    )
-    print(f"done: {len(groups) - failures}/{len(groups)} groups updated")
-    return 1 if failures == len(groups) else 0
+    DEALS_FILE.write_text(json.dumps({"updatedAt": stamp, "stores": result}, ensure_ascii=False, indent=1),
+                          encoding="utf-8")
+    print(f"done: {total - failures}/{total} stores updated")
+    return 1 if failures == total else 0
 
 
 if __name__ == "__main__":
