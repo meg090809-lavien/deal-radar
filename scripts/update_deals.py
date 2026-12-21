@@ -23,7 +23,7 @@ STORES_FILE = ROOT / "stores.json"
 DEALS_FILE = ROOT / "deals.json"
 COUPONS_FILE = ROOT / "coupons.json"
 # fast-food chains shown on the coupon tab
-COUPON_STORES = ["mcd", "mos", "kfc", "lemon", "bk", "tkk", "pizzahut", "dominos"]
+COUPON_STORES = ["mcd", "mos", "kfc", "lemon", "bk", "tkk", "pizzahut", "dominos", "dandan", "sixstar"]
 TZ = ZoneInfo("Asia/Taipei")
 KEEP_DAYS = 14
 MAX_PER_STORE = 10

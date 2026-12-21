@@ -13,7 +13,7 @@ const normCity=c=>String(c||"").replace(/台/g,"臺");
 
 let TYPES=[],STORES={},data={},updatedAt=null,loadError=false;
 let cData={},cUpdated=null,cStore="";
-const WAYS={mcd:"麥當勞 APP 的「優惠券」",kfc:'<a href="https://www.kfcclub.com.tw/Coupon" target="_blank" rel="noopener">肯德基官網優惠券專區 ↗</a>',mos:"摩斯 APP",lemon:"樂檸漢堡 LINE 官方帳號",bk:"漢堡王 APP",tkk:"頂呱呱 APP",pizzahut:"必勝客官網或 APP",dominos:"達美樂官網或 APP"};
+const WAYS={mcd:"麥當勞 APP 的「優惠券」",kfc:'<a href="https://www.kfcclub.com.tw/Coupon" target="_blank" rel="noopener">肯德基官網優惠券專區 ↗</a>',mos:"摩斯 APP",lemon:"樂檸漢堡 LINE 官方帳號",bk:"漢堡王 APP",tkk:"頂呱呱 APP",pizzahut:"必勝客官網或 APP",dominos:"達美樂官網或 APP",dandan:"丹丹漢堡門市與官方社群",sixstar:"六星炸雞門市與官方社群"};
 
 function fillStores(){
   const t=$("type").value,cur=$("store").value;

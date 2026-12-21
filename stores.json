@@ -66,6 +66,22 @@
     "keywords": [
      "達美樂"
     ]
+   },
+   {
+    "id": "dandan",
+    "name": "丹丹漢堡",
+    "color": "#e2231a",
+    "keywords": [
+     "丹丹漢堡"
+    ]
+   },
+   {
+    "id": "sixstar",
+    "name": "六星炸雞",
+    "color": "#b8501a",
+    "keywords": [
+     "六星炸雞"
+    ]
    }
   ]
  },
