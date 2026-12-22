@@ -1,9 +1,35 @@
 {
- "updatedAt": "2026-12-22T06:18:49+08:00",
+ "updatedAt": "2026-12-22T09:45:48+08:00",
  "stores": {
   "mcd": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": [
+    {
+     "title": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一、歡樂送懶人包",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "TVBS新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZU1pOUxXeHg1ZEEzRVFlU1hKRVZoSFhzYWlnU1hVLXRaMUtzZGRsUEZxUmpvbS0wd3J2bDB1a2h4VDZ1cWMtUTBFM0RjQQ?oc=5",
+     "codes": []
+    },
+    {
+     "title": "麥當勞買一送一連7天！大薯、薯餅、6塊麥克雞塊、冰炫風都有，年底省錢先領免費優惠券",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "WalkerLand 窩客島",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44WXdfQWdRTEhIM3gybzZOSkdSTHF3ME5DMmJudjNIU0dzMXEwZENXNkstM0txRGpJUzktRjJKazVQY25uczNkNTIwbUczZUM0a202NnR3OGFRazB5a1E?oc=5",
+     "codes": []
+    },
     {
      "title": "優惠碼快記下！麥當勞雞塊買10送10　深夜雙人套餐8折",
      "detail": "",
@@ -42,28 +68,15 @@
      "channel": "NOWnews今日新聞",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CSDlPTDZ0Z21EaW5iUTUzZjJoZ2JrdWltSGF0TDJaVmFPT0ItMm4xTUZCZW9IbWhKdUNZYmtxWlVrRDFicGgzeEtONkU?oc=5",
      "codes": []
-    },
-    {
-     "title": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一、歡樂送懶人包",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-14",
-     "regions": [
-      "全台"
-     ],
-     "channel": "TVBS新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NZU1pOUxXeHg1ZEEzRVFlU1hKRVZoSFhzYWlnU1hVLXRaMUtzZGRsUEZxUmpvbS0wd3J2bDB1a2h4VDZ1cWMtUTBFM0RjQQ?oc=5",
-     "codes": []
     }
    ]
   },
   "mos": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": []
   },
   "kfc": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
@@ -111,15 +124,15 @@
    ]
   },
   "lemon": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": []
   },
   "bk": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": []
   },
   "tkk": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
@@ -150,19 +163,19 @@
    ]
   },
   "pizzahut": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": []
   },
   "dominos": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": []
   },
   "dandan": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": []
   },
   "sixstar": {
-   "updatedAt": "2026-12-22T06:18:49+08:00",
+   "updatedAt": "2026-12-22T09:45:48+08:00",
    "coupons": []
   }
  }
