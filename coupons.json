@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-22T21:42:46+08:00",
+ "updatedAt": "2026-12-23T00:29:05+08:00",
  "stores": {
   "mcd": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": [
     {
      "title": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一、歡樂送懶人包",
@@ -28,6 +28,19 @@
      ],
      "channel": "WalkerLand 窩客島",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44WXdfQWdRTEhIM3gybzZOSkdSTHF3ME5DMmJudjNIU0dzMXEwZENXNkstM0txRGpJUzktRjJKazVQY25uczNkNTIwbUczZUM0a202NnR3OGFRazB5a1E?oc=5",
+     "codes": []
+    },
+    {
+     "title": "麥當勞「夏季優惠券」開跑！「買一送一、加1元多一件」限時28天",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-21",
+     "regions": [
+      "全台"
+     ],
+     "channel": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GYlJZeEZiTFl3MUtMNld4d2NlSWJuR1lsQUZDeWxwX3JUM0JDTmtWY2Q0N2diWnZ6eDlNZHZnMVpReGVEWHNua9IBTEFVX3lxTE01N3JXakhScTJ0YXBLTHVXbWxpMUw0bU5ia2d0YVdDaUk4LUZ1QmhaY25ieTJGNTlrd3M3TGhzMnlhVnFfQjQ1SFdYV0Q?oc=5",
      "codes": []
     },
     {
@@ -85,7 +98,7 @@
    ]
   },
   "mos": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": []
   },
   "kfc": {
@@ -150,15 +163,15 @@
    ]
   },
   "lemon": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": []
   },
   "bk": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": []
   },
   "tkk": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
@@ -202,7 +215,7 @@
    ]
   },
   "pizzahut": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": []
   },
   "dominos": {
@@ -210,11 +223,11 @@
    "coupons": []
   },
   "dandan": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": []
   },
   "sixstar": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "coupons": []
   }
  }

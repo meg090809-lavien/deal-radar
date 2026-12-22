@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-22T21:42:46+08:00",
+ "updatedAt": "2026-12-23T00:29:05+08:00",
  "stores": {
   "mcd": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "麥當勞APP會員，每週能收到什麼專屬優惠？",
@@ -65,6 +65,18 @@
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwb0VMdmt4Ujg2VVN5SFFJaVppRGc1cXlvX1poYUtzMjFWWU9mLU5GdlJ5WHV6bTBGckVNSEdtZDRlbUpvZ3FLTTdmVms?oc=5"
     },
     {
+     "title": "麥當勞今起「套餐漲10元」　新菜單一次看！加碼連5天「9品項」買1送1",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2UFB6QUJXOHhYQ2lIdlc4d0RnX2ZYS3lWbWp1Z0Z5Q0Vva1dKYmVRZE0wWmMtSlQ4REoyOWhMMkd0VkVKN0o4aNIBTEFVX3lxTE1kUGVXc2EwV00wcGxjR2VtUjI3SkdDODcwaDdUaUE3MjNpUGJUeVNFY3I3bUZrRlpHaVI0ckJIN19OSk9VRlB2RGs3ejA?oc=5"
+    },
+    {
      "title": "冬至「麥當勞買一送一」開嗑大薯雞塊 歡樂送優惠免費吃炸雞",
      "detail": "",
      "start": "",
@@ -101,7 +113,7 @@
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44WXdfQWdRTEhIM3gybzZOSkdSTHF3ME5DMmJudjNIU0dzMXEwZENXNkstM0txRGpJUzktRjJKazVQY25uczNkNTIwbUczZUM0a202NnR3OGFRazB5a1E?oc=5"
     },
     {
-     "title": "麥當勞「大薯、６塊雞塊」買一送一！OREO冰炫風、薯餅也有，連７天免費送麥脆雞腿",
+     "title": "麥當勞「夏季優惠券」開跑！「買一送一、加1元多一件」限時28天",
      "detail": "",
      "start": "",
      "end": "",
@@ -109,25 +121,13 @@
      "regions": [
       "全台"
      ],
-     "channel": "食尚玩家",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02ZEQ4N1Y3OWtnVXFMZWRDMGwzSXN0dExSYmdHamFnZGNENHk2V3VRV1oyejJqVWdzUGJuWkFlYWJFOTBjSmoyTjNrT2lwanpTMzJEUA?oc=5"
-    },
-    {
-     "title": "麥當勞買一送一！大薯、麥克雞塊、冰炫風買一送一…9張優惠券限時領，加碼肯德基、頂呱呱速食優惠必收",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-21",
-     "regions": [
-      "全台"
-     ],
-     "channel": "今周刊",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2cxWFBVZHV6a2JYQTRXU0ZsM29WNFlJQkpZZ1dHWU1XUVJLUDlNRkZ0TGNib01HRnozQ0dEODRJbkxtTEcwT1VQZHFRS2s5TTJleTMySXF0NERZVVBONEpjUGVRc0xVVVo0Ql80eEFGNVlBNHJsOVlWZnJ1WS1OVA?oc=5"
+     "channel": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GYlJZeEZiTFl3MUtMNld4d2NlSWJuR1lsQUZDeWxwX3JUM0JDTmtWY2Q0N2diWnZ6eDlNZHZnMVpReGVEWHNua9IBTEFVX3lxTE01N3JXakhScTJ0YXBLTHVXbWxpMUw0bU5ia2d0YVdDaUk4LUZ1QmhaY25ieTJGNTlrd3M3TGhzMnlhVnFfQjQ1SFdYV0Q?oc=5"
     }
    ]
   },
   "kfc": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "紙包雞買一送一排不到還改規則！網友灌爆肯德基留言區",
@@ -252,7 +252,7 @@
    ]
   },
   "mos": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "摩斯漢堡2027新春新品登場！經典漢堡變身義大利濃湯麵 禮盒買10送1",
@@ -279,7 +279,7 @@
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pWkMwNk9fM1prWnQyalZIZlNWRGpMRHVha3VRYTl3MllmY2xkRkE0dkFMMmVfMWdNRmoySFZjY2gwanJ3YU1pak1HeENJaWJsSklUeDZ2cWRSUXlZ?oc=5"
     },
     {
-     "title": "摩斯漢堡消費滿200元 贈MOS Friends聖誕限定L夾",
+     "title": "摩斯漢堡消費滿200元 贈MOS Friends聖誕限定L夾...",
      "detail": "",
      "start": "",
      "end": "",
@@ -305,7 +305,7 @@
    ]
   },
   "bk": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "漢堡王全新「BBQ犇牛堡」只賣8周　麥當勞限時買1送1",
@@ -430,7 +430,7 @@
    ]
   },
   "tkk": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
@@ -507,8 +507,20 @@
    ]
   },
   "pizzahut": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
+    {
+     "title": "「必勝客披薩」只要66元！大披薩買一送一、聖誕花圈５折，６大優惠搶先看",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "食尚玩家",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HVXc2eG1IVlNBTTBiamdyMzF2TXdTMFVlZWhMNW9sQ29PUlIzOHlxT2R0X2pDZXdYSXFjNzlvVEdUN25WdjUtcVhzLWMxWUxmX1hqOA?oc=5"
+    },
     {
      "title": "鎖定年末聚餐商機 必勝客推優惠套餐、比薩娃娃與101 煙火觀賞席",
      "detail": "",
@@ -616,23 +628,11 @@
      ],
      "channel": "上報Up Media",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WWE1pck4wWU1BRkVWYXBMVlMwMDVxdVljdXgtZHRjY3M4OGtlbkYtWm95N2ZvMmhDQ09iZ25FY3NsdHowLVdUYm9qVklQbDBqeUtWd2k1bDNTQUk?oc=5"
-    },
-    {
-     "title": "12月美食優惠一次看！三商巧福、福勝亭、三商炸雞、摩斯漢堡、肯德基、必勝客、聚日式鍋物、青花驕8品牌攻略",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-09",
-     "regions": [
-      "全台"
-     ],
-     "channel": "LIFE 生活網",
-     "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPRWhESzVxcE90MXdLRERFRWVlVk96T0VGXzJwdG1MTEdsSUxFT1ZLeE94S0pWSGtsRmFydXRablpYRlVobHJ2SmVzSUNfUWk4T1c3M0RJVHJmVkZkdmp1QmktZElfZXd0bHREU04yNWpOdUIyVFhSS29ZdUFWSGpENnVBNWpzVHF6ZDVLZ2VhcTFnUTB2UzFDTGRRZVZXSFRxVWdZRzF0OEkzSnpBMGVDWTYzenpYZTEzQ29OZ21MbVozeEw1UVo1OGVIdGczQm0zVUZTdEQ2M1FKYzBBYmFwOWdzWThPZVVjdUdaSUNnTFI3ZzU3N2RmTU5HdTFvWTR0WXExa2hKNU9KZnNQQUU3SGZ3ZklUWERvbVJZc3gtbVBkV0IwS0ttLVFvSm92cDZNY1h5YmVOdThlSi1ibWYwUWRFWFVZMm0zX1FUM2JVbk9QOFRWSlR5NGtzeDRWS242MDRN?oc=5"
     }
    ]
   },
   "dominos": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "2027年1月優惠懶人包：劍湖山名偵探柯南跨年夜狂歡、漢堡王買一送一、達美樂外帶買大送大、九族櫻花祭早鳥880起",
@@ -659,6 +659,18 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzVUJlcDVKSUg1Z1VncjcwR0xFMGlrWWtzdGprZjVZM3I2a3l3bTRlazNTdjFiU2JtcmhYSVpPVEc2NGxtcFlvVkF5S2hNekJ5enlxeU53?oc=5"
     },
     {
+     "title": "披薩竟然可以轉！達美樂二度聯名Keychron 推「披薩指鍵陀螺」盲盒3D 樂無邊披薩鍵帽敲碗成真",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-17",
+     "regions": [
+      "全台"
+     ],
+     "channel": "JazzNews",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51VVA4TExXWmNlQjNzWGxhMlN1OGM5WnNjSFJsNldEaGFHb1R0aWl6MWdkbE9IaloySXpkV1RhTGVaRllKRGJyaUdRbXl3alFfUV9DTFpfMHRfcWxGWFBfNE9zMWUyZU0?oc=5"
+    },
+    {
      "title": "達美樂、必勝客買一送一！免費送超Q「披薩指陀螺」盲盒，加60元吃無邊披薩",
      "detail": "",
      "start": "",
@@ -681,18 +693,6 @@
      ],
      "channel": "Cosmopolitan",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDlXdWZDR3Job0t1Mzhjc0kwZmxNM3FJdnBBUE1XNXRoZ0ROODdZbVY3eGFVWkR2VHRFdE5LYjdlbldJZW03d3FsQmlVNmVhNldqV1JCX1I4eWM4cUVnWUp6WFpXTWttYmxKa0JaakpWTkVTbWRxZVpxdGNDZEdxYnFR?oc=5"
-    },
-    {
-     "title": "達美樂Keychron「披薩指鍵陀螺」可按可旋轉！買一送一樂無邊披薩",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-14",
-     "regions": [
-      "全台"
-     ],
-     "channel": "NOWnews今日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBoX0FYZUc4WE9CNnp1Q3c1WmR3WWtoNFk5UENvRTJ4ckRkbFFXMGJFb0JWbzZMamdMQkYyQ0tDVWRjZUtDNHRWNjB0Zkg?oc=5"
     },
     {
      "title": "【雙12速食優惠】披薩、漢堡買一送一！麥當勞、漢堡王、必勝客、達美樂等 8 家速食優惠懶人包",
@@ -733,7 +733,7 @@
    ]
   },
   "pxmart": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "14杯369元｜全聯福利中心",
@@ -796,18 +796,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIbDBydzdaRlFYNTNMcmhTTjBGMDN2b0doQ293VXlpWFBQSFU1eHVDeG1fUnh6LXJSZUdjV19fcGNHSEVmSHhwTjRMcmxvTldEVmZscnJqOWY5LUk?oc=5"
     },
     {
-     "title": "全聯買夯牌「橄欖油」！驚見優惠買1送1　婆媽暴動秒搶",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-21",
-     "regions": [
-      "全台"
-     ],
-     "channel": "三立新聞",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0xeDJiRW4yYzlQV0J4SUtHMVA4dDNZZVRoU1h6c3l4Ql9tbmFIWlotdjVtRHZGcUZmaVZQR0JkUF9hZTFIcHdn0gFLQVVfeXFMT0lMWGhGX1ViSFpCSjNwemtHNEdXTGtCb2M1Um1CZzkyRlU0dTI2bTd1WUVic1FNUE5EcUo5ckdTRGNLQnNWZTkySGlz?oc=5"
-    },
-    {
      "title": "冬至湯圓優惠戰！全聯下殺2盒91元 超商最省第2件5折",
      "detail": "",
      "start": "",
@@ -829,7 +817,7 @@
       "全台"
      ],
      "channel": "udn",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IVjlMcmJaMENvX05XeGlRU3RpOVpQNmZ5dHR5MmVYaUdpUUZLWGZieF9jczhiYXdmOUd6TGhpOUpYbG01alMtbVV1RmFvbVZLVHV30gFYQVVfeXFMTkZlZGlGaF9FWWQ0SDAwSklOOHIwUXhhU01LaE5IaXBNaG81MUdjZ2g4anFfN3FIdFVYYmRQV2RJTEVBTHNmdmpJNFp0ekhxZktNT25EWGdBdg?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaHRFNUxISUJvdmVzS1FjQzNmQVhHdjBSVlZPbXJrYUZZUFpvYUVYV0ljcjFVLUlvNEVPWWFBMDJjOHlDU0JLTmUtdDFDdjNHa0t3S0psVjZScHFFc2R6SVMyN3Q4eGp2eDVRZGZVUFpCend4QTA4YVRjcEJraXVnWQ?oc=5"
     },
     {
      "title": "冬至湯圓優惠懶人包！全聯、愛買、萬家福創意新品齊發 限時39元起",
@@ -854,15 +842,27 @@
      ],
      "channel": "NOWnews今日新聞",
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qemV4Ri1kaWhXMW4tNkpVQ2ZRQ2VEYWRwS3BsT1g1cWFpbzZERUxhem9TYzRLckFZMUZVOVVkcndsb2tMNGt4b0NqTlg?oc=5"
+    },
+    {
+     "title": "迎接甜蜜聖誕節、跨年！7-11哈根達斯買2送2 全聯雪糕任選買2送1",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-18",
+     "regions": [
+      "全台"
+     ],
+     "channel": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sdTFRQ3VIandMYXU2RmhhVkJLY0J1WmJ3U2YtdnNDcjZlZFZLMC1XY0p4WlVMSHNjeFRJUDNnYkFRRzRvZ2xLWmJITXg?oc=5"
     }
    ]
   },
   "savesafe": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "carrefour": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "抗漲開吃！家樂福、全聯推平價餐盒　一個只要60元",
@@ -891,8 +891,20 @@
    ]
   },
   "costco": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
+    {
+     "title": "好市多洗衣神物特價！婆媽見價格暴動　眼尖網回家一看哭了",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1GVXBSVjc3TEdnYnZzdDVqZWNBd0FVZnlUczJQRzNVRkRpVGlhX1UyYzM0akxJU2tYeTFIUDVIdjBYemJ2eUc00gFLQVVfeXFMUDlWU3QxdjU4Rlp4clk2akFXclZZZTBJSWJDWVJ4UGQ4NHlvdGR0VkdlNDFBU3o5NEd5Z1E4VTRvLXhhOW9iMnZlTG9V?oc=5"
+    },
     {
      "title": "好市多會員年費沒白繳！「這些商品」靠關稅退款降價了",
      "detail": "",
@@ -1000,23 +1012,11 @@
      ],
      "channel": "Marie Claire 美麗佳人",
      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZZl9PcWpuazFOMlZnMHJvYVpoSVprNUFxa3RvUlFVM3lnQkkxNl95amZEdzByblJWZFRVVmxKT0RXd2g4M2dtQlBkempRUTdoT05ndThmVmczS0R5c0ZhSw?oc=5"
-    },
-    {
-     "title": "老協珍攜手米其林一星晶華軒推出2027限定年菜，首推石斑西施泡飯與好市多五道式家宴",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-15",
-     "regions": [
-      "全台"
-     ],
-     "channel": "TRAVELER Luxe旅人誌",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56dXc0SnluVkcwNGRIVThWeXJlYVFqdUlZSGViUzc5MDI5Tm9fNWtEeGc0QzhtTFo1RGoyaTZjV0twVFMwby1IbmlhYXdXZXluVlYtRVJ0bG9nOEp6NXdZOA?oc=5"
     }
    ]
   },
   "simple": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "咖啡買20 送 20、燒仙草買一送一！7-11、全家、萊爾富、OKmart、美廉社等冬至熱飲優惠懶人包",
@@ -1141,11 +1141,11 @@
    ]
   },
   "rtmart": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "seven": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "2027年7-11新年福袋開箱！吉伊卡哇/三麗鷗/星宇航空等140款福袋禮盒，最大獎抽300萬0050 投資金",
@@ -1244,6 +1244,18 @@
      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qd05jRmh0ZFFMX2pXVGozbm4zc2hkUWJKR2hPMHliSDRyUjBCeWVwLXRXeGtHdUxKSGlFR2g5OUF4SHpPeU1CY1NwazFHLXl0c2c?oc=5"
     },
     {
+     "title": "不漲價反特價！小七早餐加蛋「只要3元」　超商茶葉蛋優惠一次看",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-21",
+     "regions": [
+      "全台"
+     ],
+     "channel": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MZ3daT2sxRFdoelBUSzNjY2x2aldMQjJsUHkzQ0lkVHliRXdReXkwenZnZjNxazNyNjF4U1FSUTFpbGZQWkhjTNIBTEFVX3lxTFBKVWd4R0o1MFJtdDB5dUx6YV9yOTJnbF9Fb1NVM1JnVDQxbVlBUkpfZXAyUndGZ0RlaDZfeEtjOEdyejJhNFAzNVkzZ1o?oc=5"
+    },
+    {
      "title": "7-ELEVEN「GODIVA開心果風味黑巧克力飲」12/23開賣，杯套贈50元折價券",
      "detail": "",
      "start": "",
@@ -1254,23 +1266,11 @@
      ],
      "channel": "Cosmopolitan",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWm9pMDE0LWlpVWphRWhqNzdMSkQtZEdMeldENXhKTDRITXJlLUxmejVjUENjcC1JR1I4RGFmbnVtdGR5UmxiekNXWDBfVGlrcEJlM1pBd09oOHNyRzNSbmtrZDEtUzJhMGpXNVdpdERjalFlWl91M0lYV2p6aGdFcDhabjkweXBuQWUzQg?oc=5"
-    },
-    {
-     "title": "2027跨年超商優惠》咖啡第2杯5元、元旦還能寄早餐！7-11、全家、OKmart、萊爾富好康大比拼",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-21",
-     "regions": [
-      "全台"
-     ],
-     "channel": "城市學",
-     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82UXdYREpieEEtZ0Fqb01IOF9zb1BBODk2RFdaa1FIWGttMkZHY2dsdzY2QS1aMjNvWlg3NmotZXBYd2QwRmFjbk1VTjhfYzA?oc=5"
     }
    ]
   },
   "family": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "加價購限量娃娃｜全家便利商店",
@@ -1395,7 +1395,7 @@
    ]
   },
   "hilife": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "萊爾富擴大跨年服務量能！信義區兩門市12月31日上午10時起拆門迎客 咖啡與零食優惠一次看",
@@ -1470,18 +1470,6 @@
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCb1Rlc3FoRTFtUUZOWlJ0b3hIOW03QkN6Ui1mV1JnTzdHZXJrUHlJTWJ0alpsa1lhS2U4WWJBVjJsOWtoTF9IaFBhcDY3V0lWTVh2bThGSWE0Z1U?oc=5"
     },
     {
-     "title": "萊爾富冬季飲品「櫻桃牛奶果昔、焦糖瑪奇朵」開喝！迎冬至推創新口味湯圓任選3件75折",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-20",
-     "regions": [
-      "全台"
-     ],
-     "channel": "Zeek玩家誌",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xcEp6RktrYjlOeVJHYWIwV25oUDlueEJ6Ti1LOWRreHlwWDRLc2VzX0pmWTdiWUhTd2NZYW5FdFlhekhMMkVLcHA2bkFXcDFDZGc?oc=5"
-    },
-    {
      "title": "冬至超商咖啡優惠》7-11精品2杯99元、全家限時5折、萊爾富美式22.5元",
      "detail": "",
      "start": "",
@@ -1492,6 +1480,18 @@
      ],
      "channel": "民報",
      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zRlNoc29CUmw3WWxkTEdTZnNIcFZMaElCaXNRTVA4QVY1WnJyMFFRR2JCWGZFMEtjTWJEamp4UUdqXzFhU0RhV3llYUo3M3N2NUpIQTNzVlhuUjVwN1dV?oc=5"
+    },
+    {
+     "title": "萊爾富冬季飲品櫻桃牛奶果昔69元 冬至湯圓2件8折",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-18",
+     "regions": [
+      "全台"
+     ],
+     "channel": "蕃新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40VWRROU5mRUl6Z1AwVWdkak4tTXNsdUppNFZtaE9uWFNDVk1VMGJmSHIxamJWNklRNmJyRWhNM1g5aWN3dmlvdnRDM09GNGp3Tmc?oc=5"
     },
     {
      "title": "冬至超商週末優惠！7-11湯圓買２送１、全家霜淇淋第２支６元，萊爾富咖啡優惠",
@@ -1520,7 +1520,7 @@
    ]
   },
   "okmart": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "2027跨年超商優惠》咖啡第2杯5元、元旦還能寄早餐！7-11、全家、OKmart、萊爾富好康大比拼",
@@ -1561,7 +1561,7 @@
    ]
   },
   "starbucks": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "星巴克聯名寶可夢又來了！4款上海限定星杯12/22開賣 皮卡丘必收",
@@ -1668,7 +1668,7 @@
      "regions": [
       "全台"
      ],
-     "channel": "udn",
+     "channel": "UDN",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMGI4UFBoVFJQdHFOb09OUEZQNHlVNHljV2tGYk13U3VHcTJMUUtWOUxkVHpzQy1QWnE5X2FsWUh6QTl0UjZpeF85TlF3aTFycjRCdTN5azR0cmJZ?oc=5"
     },
     {
@@ -1686,7 +1686,7 @@
    ]
   },
   "louisa": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "85度C推四款冬季暖飲50元起 路易莎抹茶配海苔玩創意",
@@ -1727,67 +1727,43 @@
    ]
   },
   "85c": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
-     "title": "耶誕手搖優惠！CoCo買1送1 85度C第2杯30元",
+     "title": "第２杯30元｜85度C",
      "detail": "",
      "start": "",
      "end": "",
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "regions": [
       "全台"
      ],
-     "channel": "TVBS新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qT3VDOTNGX3ZJWi1ibE4wa3UyUUVqb25fS2FEcGI4NkVwZThVYmhKSzBuY25RRTNQanQ3bUlzWGZ4bEE0dXZXcF8wNVNfUQ?oc=5"
+     "channel": "食尚玩家",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42eHBfbm54N21FR29ETWRUMU5Ob0FjUEVPWFgzMlNCczdGNlhrLVQ4S25xbDVaTjlZU2xWc0RYcmRzeDc4cGI2WDhQcTVEOGJGOU0tZWFn?oc=5"
     },
     {
-     "title": "85度C平安夜大杯咖啡第2杯30元！寄杯10杯最高省550元",
+     "title": "85度C平安夜超殺優惠！大杯咖啡優惠還多省550元 麵包第二件半價",
      "detail": "",
      "start": "",
      "end": "",
-     "published": "2026-12-21",
+     "published": "2026-12-17",
      "regions": [
       "全台"
      ],
-     "channel": "TVBS新聞",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03WjNxR1ZTcXFUNllIWEpQbGhWRVVDWER2dTRjT3NySEpYSENmc29HcTVCcGFEMFpRMy1pYmdTUFNrVmFGdDlGLWp2aE5Ca0Et?oc=5"
+     "channel": "鏡新聞",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BTmpKRmxvR3NSS1htS3dnVDNtNTV0THlkeFNlMVBUV3RGUE1jODBlVEI2Z3RNWFhLX19JVTI4MU50QnpydlJZVDAxTlRPVU9YN1E?oc=5"
     },
     {
-     "title": "聖誕咖啡優惠！85度C第二杯30元 寄杯無期限：狂省550元買法攻略",
+     "title": "天冷喝熱飲！CoCo都可買1送1、2杯70元快搶85度C暖飲50元起- 生活",
      "detail": "",
      "start": "",
      "end": "",
-     "published": "2026-12-20",
+     "published": "2026-12-15",
      "regions": [
       "全台"
      ],
-     "channel": "NOWnews今日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IcmtZVXdZYlNjNDZqdURIdHBaaTBYSHFlT1lKOXpDTGhYQ0c5Smo3VHdDU3lRd3BDQ0dJdldpeExldDNoaFc2eVgxNkU?oc=5"
-    },
-    {
-     "title": "討論牆| 85度C平安夜優惠來了！蛋糕兩條359元、咖啡第二杯只要30元，麵包還有第二件半價！",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-20",
-     "regions": [
-      "全台"
-     ],
-     "channel": "LINE TODAY",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3OEg3ZFZrM2h3M0EtUmhvUzYybW5PeGhibVZxY0QwTXJYRkR3NzJzdDlzQy1HWWc2eURQUGtIbjkyc2gtMFNGOFdrbDBnbEt4LThjU01pVWU4VkpfVFpGV3BtQmc?oc=5"
-    },
-    {
-     "title": "咖啡控衝！85度C平安夜第2杯30元 客美多登南港抽日本機票",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-18",
-     "regions": [
-      "全台"
-     ],
-     "channel": "中時新聞網",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Cd2ZvNW1SUHRyY0IxRUVBWnA4VkQ5dTdURVZwYjN4cUl3VW9xeDRvSW52b0xpbGxCek1SNTNhMFVRcEhnamlDUG9HeVBRYm5JbFZpcm9kMjJybmZnWHJha3Zpc3oyTDdmbE9GN3BR?oc=5"
+     "channel": "工商時報",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UVmhYcjZCMFVQcWZIdVItRy1JV0JfcGdObThNQWRJUktXYm5Sam5Cc3pXaWNLd0c3SFI1VGY3b1NTRGNJTkM5X21vS19CU2gxRXd4OHVMYnI0djZMZ18w?oc=5"
     },
     {
      "title": "85度C冬季限定4款暖飲開賣銅板價50元起",
@@ -1816,7 +1792,7 @@
    ]
   },
   "cama": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "草莓手搖飲買一送一！五桐號新增「可爾必思粉粿」、萬波加「米麻糬」 CAMA、星巴克等30 款特調懶人包",
@@ -1833,11 +1809,11 @@
    ]
   },
   "50lan": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "chingshin": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "討論牆| 手搖飲新品優惠快看！有飲開心果系列回歸、聯名HERSHEY'S，阿檸葡萄青檸、清心福全柚子綠茶登場",
@@ -1926,8 +1902,20 @@
    ]
   },
   "coco": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
+    {
+     "title": "CoCo、先喝道買一送一！「百香雙響炮」第２杯０元，珍奶、芒果綠29元起",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "食尚玩家",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RcEJfQ2E5VEp2WDlsLVJwUXRkUnRwWUM3VHRCVTVFUnVWWWFJMHZzNzZtMHhSc3JTZXF0Y0lIaFpXVUc3S3JLMk1FWVdaMUVTZU1YMQ?oc=5"
+    },
     {
      "title": "手搖飲買一送一爽喝CoCo、功夫茶！大苑子、迷客夏耶誕優惠連3天開喝",
      "detail": "",
@@ -1961,7 +1949,7 @@
      "regions": [
       "全台"
      ],
-     "channel": "udn",
+     "channel": "UDN",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMGI4UFBoVFJQdHFOb09OUEZQNHlVNHljV2tGYk13U3VHcTJMUUtWOUxkVHpzQy1QWnE5X2FsWUh6QTl0UjZpeF85TlF3aTFycjRCdTN5azR0cmJZ?oc=5"
     },
     {
@@ -2035,23 +2023,11 @@
      ],
      "channel": "東森新聞",
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45eGg0UG5OUU9fVUpkWVlleU1PS3J1YTNUczY1cHNyd040TENLbHpBUllfRDA1UGZCbnY4M2RLdlQzT2g5SmVCcFpjMWd4bXdjRGFLRA?oc=5"
-    },
-    {
-     "title": "2026草莓手搖飲推薦！五桐號、萬波、CoCo都可等9大品牌新品一次看",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-19",
-     "regions": [
-      "全台"
-     ],
-     "channel": "網路溫度計 DailyView",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVcTJTNXB4QnhWaUR5TzQzdEtXR0JSVDdlTlFEYllmcGR3VW1vcmtlWWNXZDR6OFJHcUxIckoxeVNfZDVlUUJadlVhOVJJWWxjWmx3?oc=5"
     }
    ]
   },
   "milkshop": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "手搖飲買一送一爽喝CoCo、功夫茶！大苑子、迷客夏耶誕優惠連3天開喝",
@@ -2086,7 +2062,7 @@
      "regions": [
       "全台"
      ],
-     "channel": "udn",
+     "channel": "UDN",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMGI4UFBoVFJQdHFOb09OUEZQNHlVNHljV2tGYk13U3VHcTJMUUtWOUxkVHpzQy1QWnE5X2FsWUh6QTl0UjZpeF85TlF3aTFycjRCdTN5azR0cmJZ?oc=5"
     },
     {
@@ -2140,7 +2116,7 @@
    ]
   },
   "kebuke": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "可不可攜手BEAMS DESIGN推冬季第二波，極上焙茶厚乳開賣，加價19元收聯名保冷袋",
@@ -2229,7 +2205,7 @@
    ]
   },
   "wootea": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "草莓手搖飲買一送一！五桐號新增「可爾必思粉粿」、萬波加「米麻糬」 CAMA、星巴克等30 款特調懶人包",
@@ -2282,7 +2258,7 @@
    ]
   },
   "macu": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "麻古、可不可、CoCo...12月飲料新品登場！這1杯Threads網友大讚「香醇好喝」， 最新飲料店買一送一優惠總整理",
@@ -2383,7 +2359,7 @@
    ]
   },
   "truedan": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "珍煮丹買一送一！只有5天「0元多一杯復刻紅茶拿鐵」無預警優惠，飲料控喝起來",
@@ -2400,7 +2376,7 @@
    ]
   },
   "hechaloh": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "JOJO迷快收藏！鶴茶樓推出黃金之風雙面聯名杯！",
@@ -2429,7 +2405,7 @@
    ]
   },
   "tp_tea": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "茶湯會 X GILIGULU「茶得其樂」登場！茄芷袋加購 158 元起、可可兩杯 88 折迎新年",
@@ -2482,7 +2458,7 @@
    ]
   },
   "dayungs": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "大苑子「聖誕歡聚」12／23-12／25限時三天優惠",
@@ -2517,7 +2493,7 @@
      "regions": [
       "全台"
      ],
-     "channel": "udn",
+     "channel": "UDN",
      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMGI4UFBoVFJQdHFOb09OUEZQNHlVNHljV2tGYk13U3VHcTJMUUtWOUxkVHpzQy1QWnE5X2FsWUh6QTl0UjZpeF85TlF3aTFycjRCdTN5azR0cmJZ?oc=5"
     },
     {
@@ -2531,6 +2507,18 @@
      ],
      "channel": "LIFE 生活網",
      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPNHJwWEt0dUlxcTBjT2Y2Vm14cU9sdlhQbDdNNFZTRWo0U1pWcXVHTkNSWkwwOEQzOEVzVjVYczJlLUNDX3NpODZsRzluQks5LTgwaTVUWXdsLWg5cWpTaXMxakw2cHh6SmoyVXJibUcyX1pibnRkUXI4WHZMdFUxZW1MdXNLV1JBS1lhSVBqaHhleWZBQV9ud01FeWd5SWZyVnhBNnk3UkpRRk9aS2hNaksxRzdOWUJ1REcxR19VNlZtQU9JU1V3RXJTRkswa0stVGo4YTJCWWo3ZTBDNUdQYmRKWVo3T0FGNDZsZURONmlfbTFzXzJ2TTA3VThwN3diLXVRc21naEM3Z3pRbWVXZ0M5MkQxMHNfbkJ4Q3NoNHhDcEdfUWlrdEd4TU1hek5VT0FHTkdfVDFYRVgyY1ZQcFdhQlhXQXNaM3haS292YVl5SzNHNm8wY3hOdUF1Z1dEckpZZA?oc=5"
+    },
+    {
+     "title": "大苑子會員購買莓好系列飲品 抽新鮮大湖草莓1kg",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-16",
+     "regions": [
+      "全台"
+     ],
+     "channel": "卡優新聞網",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lcWVfanAyRHJ5ajBJMzY5aThVQkh6dFAxMndCakZKcm05aXZ4d3NpTWJUX2R2NXk0aEFiQThKbWRPaFNBTFZzb3FQQUNreE9EWEZtMVpOV2w5dUNE?oc=5"
     },
     {
      "title": "今天喝！星巴克、CoCo都可買1送1　大苑子抽1公斤草莓",
@@ -2557,18 +2545,6 @@
      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LNGhaM1dQSmF1QS1jdHhlalctbnRLZmJkVkFLMVFHNzVIMHd4R0pUM213c3F3cmFxM0c3WnJDTUlUNDZEVkhVak5rUHZ4aDhSdW1meQ?oc=5"
     },
     {
-     "title": "手搖飲新話題！有飲海綿寶寶周邊再登場，UG、CoCo、大苑子新品開喝",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-15",
-     "regions": [
-      "全台"
-     ],
-     "channel": "Yahoo新聞",
-     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPdlVnZnEtQ3I0eWtGQ3pvNUN6Y3dWTl9pTWgyNGFUZXI5TzRuTVpaQ1FmMVlKSXNJYzhPdDBnSGxLUEhlLXVzNXRhbUdRVEhLN1BUMnl2ZFdBYmRjc1ZXZ3NtTFZzM3FRTWY5clhfTkthSHU1MWpOd1gyWS1vVDhZSkFINWRaTDlIOG5IMXBLWlR1a0dOMkU5M01YQXdhS2VjeVFmUGdLYS1qMS1sVk5ud0pMb3AtM3BEcHJYWGZUbmZkSV96MEp5MmJVaUVldmtFb3BLVTdBY2dJbDhMUmh3SEYwU0tZRnFodHh0U1g0VDlIT3ptQUx5QWxmcXZGdGFIYVJtNVZmUElMeEVIR3E5dGY1ZzNMc0YxbGNSeUhtNXNUREs1UEx3N3VvNjRZaWJqTUJYblRLTGZJc1l0Zmd3c1FYLTA3cDVVZWtRczJaQlNwZVZsRjA0YmQ1Z2JzV0Q4WGdIZUdrYXd0VFZkZFo1OHQ1aGgxZjBHY3pON0pGQXc?oc=5"
-    },
-    {
      "title": "foodpanda聯手《甄嬛傳》、大苑子推聯名飲品 68折起送盲盒、宅鬥福袋999元",
      "detail": "",
      "start": "",
@@ -2593,21 +2569,21 @@
      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBlRUFZcXhMUWJVRVpXTWpQVV9EeXRqa1lGdGlFVTRhNWpSZVVPRGxBQTNPWWNLejVHSlhWUm1KczlfQnM2SVh3UmlaWU1vWFE?oc=5"
     },
     {
-     "title": "連5天抽1公斤草莓！大苑子12/12推草莓飲品 兩限定新品95元起",
+     "title": "手搖飲新話題！有飲海綿寶寶周邊再登場，UG、CoCo、大苑子新品開喝",
      "detail": "",
      "start": "",
      "end": "",
-     "published": "2026-12-12",
+     "published": "2026-12-14",
      "regions": [
       "全台"
      ],
-     "channel": "udn",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSUNjVHVJNHB4M3ZQT2x1RDF2Sm4zYV9pS0xvcTNKeUdfV3pTNUpQdmNFS2M4aS1PTF9MUkVGaFI1R0ZsYVBZNGpudURkNEJDMmJ6UUE4eThRZ2UwcnJsM281VjJCVllRSlRpV2owZWp0X0RsbXI0LTRzd3lpOGN0QVVR?oc=5"
+     "channel": "Yahoo新聞",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPdlVnZnEtQ3I0eWtGQ3pvNUN6Y3dWTl9pTWgyNGFUZXI5TzRuTVpaQ1FmMVlKSXNJYzhPdDBnSGxLUEhlLXVzNXRhbUdRVEhLN1BUMnl2ZFdBYmRjc1ZXZ3NtTFZzM3FRTWY5clhfTkthSHU1MWpOd1gyWS1vVDhZSkFINWRaTDlIOG5IMXBLWlR1a0dOMkU5M01YQXdhS2VjeVFmUGdLYS1qMS1sVk5ud0pMb3AtM3BEcHJYWGZUbmZkSV96MEp5MmJVaUVldmtFb3BLVTdBY2dJbDhMUmh3SEYwU0tZRnFodHh0U1g0VDlIT3ptQUx5QWxmcXZGdGFIYVJtNVZmUElMeEVIR3E5dGY1ZzNMc0YxbGNSeUhtNXNUREs1UEx3N3VvNjRZaWJqTUJYblRLTGZJc1l0Zmd3c1FYLTA3cDVVZWtRczJaQlNwZVZsRjA0YmQ1Z2JzV0Q4WGdIZUdrYXd0VFZkZFo1OHQ1aGgxZjBHY3pON0pGQXc?oc=5"
     }
    ]
   },
   "yimuday": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "Threads瘋傳比例跟著點！一沐日2款紅心芭樂飲料新品，芭樂紅柚、芭樂甘露都要喝到",
@@ -2624,11 +2600,11 @@
    ]
   },
   "dejeng": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "chunshuitang": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "台北遛小孩新去處！日本TOMICA&PLARAIL交通慶典來台，台灣限定「春水堂車車」先搶",
@@ -2645,8 +2621,20 @@
    ]
   },
   "guiji": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
+    {
+     "title": "大茗×SUNSUN「5款聯名周邊」太可愛！龜記「ZO&FRIENDS」第二波開賣",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "UDN",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BZTVuOVp6TnlVMHRCeWc4S3VYWVlYWGVkZFJPcXF1bEh0ZVdXV0RROURqTk9GNy1LaXMtcjA0dVZTVGlEMnB6TEVwS0hKRC1WdEVEVS1zcVlxTURYVzJKYi1xZXZlN1I0Yko3aDd0UGNGX0U?oc=5"
+    },
     {
      "title": "龜記×ZOA第二波1/11預購！雲朵貓絨毛提袋350元、立體公仔冰壩杯必收",
      "detail": "",
@@ -2662,11 +2650,11 @@
    ]
   },
   "comebuy": {
-   "updatedAt": "2026-12-22T18:27:39+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "chatime": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "[國際] 印尼「日出茶太」攜手哆啦A夢！聯名周邊掀開箱熱潮",
@@ -2683,7 +2671,7 @@
    ]
   },
   "laolai": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "冬日限定的雙倍甜蜜！老賴茶棧「草莓系列」12/15粉嫩回歸",
@@ -2724,7 +2712,7 @@
    ]
   },
   "wanpo": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "草莓手搖飲買一送一！五桐號新增「可爾必思粉粿」、萬波加「米麻糬」 CAMA、星巴克等30 款特調懶人包",
@@ -2837,7 +2825,7 @@
    ]
   },
   "unocha": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "手搖控嘻嘻不嘻嘻！烏弄原茶「青花椒蕎麥鮮奶、烏龍拿鐵」65元開賣，再享買5送1省錢揪團",
@@ -2854,8 +2842,20 @@
    ]
   },
   "xianhedao": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
+    {
+     "title": "CoCo、先喝道買一送一！「百香雙響炮」第２杯０元，珍奶、芒果綠29元起",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "食尚玩家",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5RcEJfQ2E5VEp2WDlsLVJwUXRkUnRwWUM3VHRCVTVFUnVWWWFJMHZzNzZtMHhSc3JTZXF0Y0lIaFpXVUc3S3JLMk1FWVdaMUVTZU1YMQ?oc=5"
+    },
     {
      "title": "萬波「米麻糬草莓歐蕾」回歸！３款草莓飲折10元，加碼八曜、先喝道草莓新品",
      "detail": "",
@@ -2871,19 +2871,19 @@
    ]
   },
   "gongcha": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "chicha": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "sharetea": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "wowprime": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "尾牙聚餐王品中餐享9折！免費招待金絲麥片蝦與魚下巴",
@@ -2946,18 +2946,6 @@
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52RTZDNUV1bzd5RUVkRGVGZl82cG9QUGFRN1BDQTZSanlVMW5FeGdfX1AtcS1pRlBSXzN2NWtFRmpZOFJMR0pzWkZJM3BqZWFpN1d3al9xeVnSAVhBVV95cUxOdkU2QzVFdW83eUVFZERlRmZfNnBvUFBhUTdQQ0E2Ump5VTFuRXhnX19QLXEtaUZQUl8zdjVrRUZqWThSTEdKc1pGSTNwamVhaTdXd2pfcXlZ?oc=5"
     },
     {
-     "title": "戶籍這7區賺翻！米其林牛排85折 王品秀畫面送千元龍蝦",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-17",
-     "regions": [
-      "全台"
-     ],
-     "channel": "翻爆",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00dDdNdFM5aXpGaHoxY21CNlBuVVZQV1BvZGEzWVZvMEViRElSSzFWQTlUYkdVNTVVTy1PVllCZWRuSzM2UUMtUzlrQUdIWWtiNk9rY0xHZUJYSkdKN3hTT2xHRjBRZTlMd3Rv?oc=5"
-    },
-    {
      "title": "竹北成王品展店新戰場！石二鍋、聚、陶板屋接力開幕 優惠一次看",
      "detail": "",
      "start": "",
@@ -3004,15 +2992,27 @@
      ],
      "channel": "知新聞",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11Y2xqSGVMa19Nd0NIdHMxT1NDSnJ5TkU1cEoyektUb3lLVkpDaE1GZGlFZFp2QjVoUGZ0c25lSS16eW5EYnJtZWNoRzBEX2RLNndJaDBOUXQyRTZlM0hfUExLUHMtdXpIV2s0VEI1Zw?oc=5"
+    },
+    {
+     "title": "跨年夜不怕餓肚子！王品大巨蛋周邊7家餐廳推優惠 最晚開到凌晨3點",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-16",
+     "regions": [
+      "全台"
+     ],
+     "channel": "udnSTYLE",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVMWJtQmc0T2hOOVlRbEJQTGtKbG5ZWlowM2Mxc1E5eEE5TnpicmpaOXM1ZDM2X1gybDh6c0JWTGlZeDNKdXhLTzVUYjVGY281LUlEQVo2ZjBJUkJOSmFOY2lR?oc=5"
     }
    ]
   },
   "thaitown": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "sushiexpress": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "雙月巧克力椒芝麵12/23快閃3天100元 爭鮮聖誕盲盒30元開搶",
@@ -3089,20 +3089,8 @@
    ]
   },
   "kura": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
-    {
-     "title": "藏壽司攜超人力霸王推21款限定扭蛋！還有獨家「布斯卡」周邊粉絲快衝一波",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-19",
-     "regions": [
-      "全台"
-     ],
-     "channel": "Zeek玩家誌",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJdWVUVDRmUEQtTkdUVmNTN2JvbTJESmxRRU0tYXdKUGtXREMxX1ZFOC1SeXlFcHZqOVcwakdESmxWNUFJbVhBTkhSUkFRWUFUYVE?oc=5"
-    },
     {
      "title": "攜手超人力霸王！藏壽司花45元保底扭蛋、壽司郎「兵長、艾連」陪吃",
      "detail": "",
@@ -3152,6 +3140,18 @@
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2LWNHWXN0NndLREFONGpHb3ZocXV0RjUyV1NkOFRocm05OFpjV3hPUF9PVHExcjlxNTkyU0FzUWhpLXlDVGZ0X1N0V2tDOHhXZXpRMXRuNkh3bVFTVXc?oc=5"
     },
     {
+     "title": "超人力霸王粉絲暴動！藏壽司聯名21款限定扭蛋12/18登場，獨家公仔、拉麵碗周邊必收藏",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-15",
+     "regions": [
+      "全台"
+     ],
+     "channel": "女人我最大",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yOHRSdXBKWDVrNFlWYlJrYjBPVk9oTmpIejVQRHI3WkM5bW80Vm9GTzBHdjZsQ1NBMFRKYnVyb1l2M1E3MjNqTmM1S2RnTERKeldz?oc=5"
+    },
+    {
      "title": "超人力霸王登陸藏壽司！21款限定扭蛋登場　麥當勞竟賣拖鞋派、飛天餅",
      "detail": "",
      "start": "",
@@ -3162,30 +3162,6 @@
      ],
      "channel": "三立新聞",
      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAybXd1VG4wRmJOWWlYb2V4WTlENlQ5eUF2VDZqbFphVHkydWxHM1JwRzR1enpSTDZMOFcwWktNak1DSGJrVGpYWdIBTEFVX3lxTE5qdDViZHhabExxeG1ZZkEzTHdtSzBmUWdjX05zT0Flel9zR3BIdHdhY0puR2M4d1VJdTM5dzBkOEh2cjQ3bEgyOGJMUlU?oc=5"
-    },
-    {
-     "title": "藏壽司聯名《超人力霸王》12/18開搶！21款扭蛋、布斯卡公仔、拉麵碗組一次看",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-14",
-     "regions": [
-      "全台"
-     ],
-     "channel": "udn 女子漾",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SbTdhTENSSjdDTkpFb3A0MGJMcWg4OG5ETElrR2U1VHZiYUdydGVIM3A5SUFDUzkzb05OWWMzU3NmVndMS003dDVudmE2NHlyaWc2c0pYbi1panoz0gFiQVVfeXFMTjZwZExNUFN5TG5fT0hGQVdCNDF0a1l2ejJkZVkzSGFIalZ3enB4WWZlY29JX3p6dFFyaklueGREdjk4d1ZZRmh5aERBYi1uaGlTNVI1WWhoN01oTEtDbXNPTlE?oc=5"
-    },
-    {
-     "title": "藏壽司《超人力霸王》21款限定扭蛋12／18登場兩波加價活動接力開搶- 生活",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-14",
-     "regions": [
-      "全台"
-     ],
-     "channel": "工商時報",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zUG91dThxNGdVRHZjdWFuU3ZvTHZfYjNHMVpQTnRnX01hYWxvcTRIZUdpNW05YVM0THJEYzMzdmpVU29KdkloVFpCeHFmRHVXWVF5Yjc0dVhkOWtrdTdZ?oc=5"
     },
     {
      "title": "藏壽司愛媛蜜柑魚祭開跑！10款限定新品一次看，日本直送漬真鯛、蜜柑鰤魚脂必點",
@@ -3214,7 +3190,7 @@
    ]
   },
   "sushiro": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "壽司郎數位迴轉壽司首登新北！鮭魚３貫60元、帝王蟹50元，還有「鮭魚聖誕樹」",
@@ -3303,7 +3279,7 @@
    ]
   },
   "eatogether": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "飯店Buffet優惠懶人包｜2026年末最新餐券價：下午茶599起、午餐799起！島語、饗食天堂、君悅凱菲屋、美福彩匯吃到飽怎麼買最划算",
@@ -3356,7 +3332,7 @@
    ]
   },
   "watsons": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "本地｜屈臣氏聖誕三日推廣 易賞錢會員全單88折再送百元券",
@@ -3385,8 +3361,20 @@
    ]
   },
   "cosmed": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
+    {
+     "title": "航海王神級燈箱只要50元？康是美真的沒在開玩笑！3COINS上momo就能買",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-21",
+     "regions": [
+      "全台"
+     ],
+     "channel": "三立新聞",
+     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOU2hzNmxoeWN4X1B3V3R5MEZHMkwyNHYzaFZ1RlEwdTZOWThYcTRtQzdNQ3c2MDdKZWlZMEROSmI1Y3RKbE94NNIBTEFVX3lxTE5Zdlhxa0NXS2YxMU42T2hmM1kyRE94dnk3R1N1azJBV3dPa05CZ3A5NGhQcUlMWHozVENyaEk4YWRCUFVVLXZXaTh3aG0?oc=5"
+    },
     {
      "title": "康是美、萬家福雙12日用品比價，衛生紙72包標299元、含運399元",
      "detail": "",
@@ -3402,7 +3390,7 @@
    ]
   },
   "poya": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "討論牆| 下班順路去寶雅補貨！8款話題新品盤點：DailyComma百元髮香水、KISSME限定眉彩、OBgE黑頭清潔棒到明治可可粒通通想丟購物籃",
@@ -3431,11 +3419,11 @@
    ]
   },
   "lemon": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   },
   "dandan": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": [
     {
      "title": "紅茶牛奶29、雞腿51元！買丹丹漢堡「總要備一堆1塊錢」？內行揭非整數用意",
@@ -3446,13 +3434,13 @@
      "regions": [
       "全台"
      ],
-     "channel": "udn",
+     "channel": "UDN",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UT05QQ2tBaXFUVlRTYUNwRFBPRmNrbFJycE9vMVNCdjZzekRldjhFT2dkQWhReFVpVmFrZFQ4clFjaDUzUDhPMzl2akM5UWJH?oc=5"
     }
    ]
   },
   "sixstar": {
-   "updatedAt": "2026-12-22T21:42:46+08:00",
+   "updatedAt": "2026-12-23T00:29:05+08:00",
    "deals": []
   }
  }
