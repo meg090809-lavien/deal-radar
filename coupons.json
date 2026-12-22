@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-22T09:45:48+08:00",
+ "updatedAt": "2026-12-22T12:30:02+08:00",
  "stores": {
   "mcd": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": [
     {
      "title": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一、歡樂送懶人包",
@@ -28,6 +28,19 @@
      ],
      "channel": "WalkerLand 窩客島",
      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44WXdfQWdRTEhIM3gybzZOSkdSTHF3ME5DMmJudjNIU0dzMXEwZENXNkstM0txRGpJUzktRjJKazVQY25uczNkNTIwbUczZUM0a202NnR3OGFRazB5a1E?oc=5",
+     "codes": []
+    },
+    {
+     "title": "麥當勞買一送一！大薯、麥克雞塊、冰炫風買一送一…9張優惠券限時領，加碼肯德基、頂呱呱速食優惠必收",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-21",
+     "regions": [
+      "全台"
+     ],
+     "channel": "今周刊",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2cxWFBVZHV6a2JYQTRXU0ZsM29WNFlJQkpZZ1dHWU1XUVJLUDlNRkZ0TGNib01HRnozQ0dEODRJbkxtTEcwT1VQZHFRS2s5TTJleTMySXF0NERZVVBONEpjUGVRc0xVVVo0Ql80eEFGNVlBNHJsOVlWZnJ1WS1OVA?oc=5",
      "codes": []
     },
     {
@@ -72,14 +85,27 @@
    ]
   },
   "mos": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": []
   },
   "kfc": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BdU1SVE9CU1VnQ080UzJhVVhGazdKOTJSMHlIOTF4cndOYU54VmJNWDZ1T2Q5cXVOSURxc1o0b3hfa2ZJa1pWcWYyTG4?oc=5",
+     "codes": []
+    },
+    {
+     "title": "麥當勞買一送一！大薯、麥克雞塊、冰炫風買一送一…9張優惠券限時領，加碼肯德基、頂呱呱速食優惠必收",
      "detail": "",
      "start": "",
      "end": "",
@@ -87,8 +113,8 @@
      "regions": [
       "全台"
      ],
-     "channel": "NOWnews今日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BdU1SVE9CU1VnQ080UzJhVVhGazdKOTJSMHlIOTF4cndOYU54VmJNWDZ1T2Q5cXVOSURxc1o0b3hfa2ZJa1pWcWYyTG4?oc=5",
+     "channel": "今周刊",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2cxWFBVZHV6a2JYQTRXU0ZsM29WNFlJQkpZZ1dHWU1XUVJLUDlNRkZ0TGNib01HRnozQ0dEODRJbkxtTEcwT1VQZHFRS2s5TTJleTMySXF0NERZVVBONEpjUGVRc0xVVVo0Ql80eEFGNVlBNHJsOVlWZnJ1WS1OVA?oc=5",
      "codes": []
     },
     {
@@ -124,18 +150,31 @@
    ]
   },
   "lemon": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": []
   },
   "bk": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": []
   },
   "tkk": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
+     "detail": "",
+     "start": "",
+     "end": "",
+     "published": "2026-12-22",
+     "regions": [
+      "全台"
+     ],
+     "channel": "NOWnews今日新聞",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BdU1SVE9CU1VnQ080UzJhVVhGazdKOTJSMHlIOTF4cndOYU54VmJNWDZ1T2Q5cXVOSURxc1o0b3hfa2ZJa1pWcWYyTG4?oc=5",
+     "codes": []
+    },
+    {
+     "title": "麥當勞買一送一！大薯、麥克雞塊、冰炫風買一送一…9張優惠券限時領，加碼肯德基、頂呱呱速食優惠必收",
      "detail": "",
      "start": "",
      "end": "",
@@ -143,8 +182,8 @@
      "regions": [
       "全台"
      ],
-     "channel": "NOWnews今日新聞",
-     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1BdU1SVE9CU1VnQ080UzJhVVhGazdKOTJSMHlIOTF4cndOYU54VmJNWDZ1T2Q5cXVOSURxc1o0b3hfa2ZJa1pWcWYyTG4?oc=5",
+     "channel": "今周刊",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2cxWFBVZHV6a2JYQTRXU0ZsM29WNFlJQkpZZ1dHWU1XUVJLUDlNRkZ0TGNib01HRnozQ0dEODRJbkxtTEcwT1VQZHFRS2s5TTJleTMySXF0NERZVVBONEpjUGVRc0xVVVo0Ql80eEFGNVlBNHJsOVlWZnJ1WS1OVA?oc=5",
      "codes": []
     },
     {
@@ -163,19 +202,19 @@
    ]
   },
   "pizzahut": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": []
   },
   "dominos": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": []
   },
   "dandan": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": []
   },
   "sixstar": {
-   "updatedAt": "2026-12-22T09:45:48+08:00",
+   "updatedAt": "2026-12-22T12:30:02+08:00",
    "coupons": []
   }
  }
