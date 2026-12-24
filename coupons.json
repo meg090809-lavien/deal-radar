@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T00:26:10+08:00",
+ "updatedAt": "2026-12-25T03:26:51+08:00",
  "stores": {
   "mcd": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": [
     {
      "title": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一、歡樂送懶人包",
@@ -98,18 +98,18 @@
    ]
   },
   "mos": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": []
   },
   "kfc": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
      "detail": "",
      "start": "",
      "end": "",
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "regions": [
       "全台"
      ],
@@ -131,7 +131,7 @@
      "codes": []
     },
     {
-     "title": "肯德基 紙 包 雞 買 一 送 一今天截止 代碼50550改限官網與APP訂購",
+     "title": "肯德基紙包雞買一送一大排長龍！代碼50550改限官網APP今天截止！",
      "detail": "",
      "start": "",
      "end": "",
@@ -139,8 +139,8 @@
      "regions": [
       "全台"
      ],
-     "channel": "蕃新聞",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92RHZ5SGFfYWVkRXNGdllONzlRc2xvdkhwY0pHUkJrdGlJdnRKUUJGeG5ndk5HM1N1YzM5blp4eVV2M3pzY21yUkJ1UlZqV0tsZ3c?oc=5",
+     "channel": "JUKSY 街星",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tM25mWThOTTNJVC0wSUtUNDM3X25Bd2kzamYyTXU4dmp4REN1TENvVzRhRDc1NWlKeGRiN3Q5bEJfQ1hoSkY2NjFGRzI?oc=5",
      "codes": [
       "50550"
      ]
@@ -163,15 +163,15 @@
    ]
   },
   "lemon": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": []
   },
   "bk": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": []
   },
   "tkk": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": [
     {
      "title": "現省177元小資族吃！頂呱呱「399元炸雞桶」10元升級辣味，再送2027新年禮85折券",
@@ -191,7 +191,7 @@
      "detail": "",
      "start": "",
      "end": "",
-     "published": "2026-12-21",
+     "published": "2026-12-22",
      "regions": [
       "全台"
      ],
@@ -228,19 +228,19 @@
    ]
   },
   "pizzahut": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": []
   },
   "dominos": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": []
   },
   "dandan": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": []
   },
   "sixstar": {
-   "updatedAt": "2026-12-25T00:26:10+08:00",
+   "updatedAt": "2026-12-25T03:26:51+08:00",
    "coupons": []
   }
  }
