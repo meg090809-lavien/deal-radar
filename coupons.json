@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T15:49:43+08:00",
+ "updatedAt": "2026-12-25T18:26:20+08:00",
  "stores": {
   "mcd": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": [
     {
      "title": "麥當勞優惠2026》12月優惠券下載、優惠代碼、買一送一、歡樂送懶人包",
@@ -57,19 +57,6 @@
      "codes": []
     },
     {
-     "title": "優惠碼快記下！麥當勞雞塊買10送10　深夜雙人套餐8折",
-     "detail": "",
-     "start": "",
-     "end": "",
-     "published": "2026-12-21",
-     "regions": [
-      "全台"
-     ],
-     "channel": "三立新聞",
-     "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9RZmY3Mi1lZF9fMHZsMzgweFNpaVE0QlVncUhNbDRuWjZmNzVBVjg5UWQ2b0Z5cWdIMVNBbmJseEVya212d19UNdIBTEFVX3lxTE5XNTlsa2hrVW9jaV9uYmItXzE0cHFYSnUzaXVVNzZSQXh1bWQwU1piU0ZMb05GTmVXN3RwYWViZDU5QkNjNXJrZm9Yalk?oc=5",
-     "codes": []
-    },
-    {
      "title": "麥當勞買一送一！中薯、薯餅、可樂雪碧…10張優惠券限時領，加碼明太子鮭魚系列、地瓜球12/16回歸",
      "detail": "",
      "start": "",
@@ -98,11 +85,11 @@
    ]
   },
   "mos": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": []
   },
   "kfc": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": [
     {
      "title": "頂呱呱冬至「9塊炸雞桶」399元！贈85折優惠券 肯德基炸雞送蛋撻",
@@ -163,15 +150,15 @@
    ]
   },
   "lemon": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": []
   },
   "bk": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": []
   },
   "tkk": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": [
     {
      "title": "現省177元小資族吃！頂呱呱「399元炸雞桶」10元升級辣味，再送2027新年禮85折券",
@@ -228,19 +215,19 @@
    ]
   },
   "pizzahut": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": []
   },
   "dominos": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": []
   },
   "dandan": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": []
   },
   "sixstar": {
-   "updatedAt": "2026-12-25T15:49:43+08:00",
+   "updatedAt": "2026-12-25T18:26:20+08:00",
    "coupons": []
   }
  }
